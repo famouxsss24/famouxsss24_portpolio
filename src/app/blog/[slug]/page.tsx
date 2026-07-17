@@ -694,7 +694,7 @@ model.save_pretrained_gguf("model_name", tokenizer, quantization_method = "q4_k_
 
                             {post.tags.length > 0 && (
                                 <div className="mt-12 pt-12 border-t border-border/40">
-                                    <h3 className="text-lg font-bold mb-6">Related Topics</h3>
+                                    <h3 className="text-lg font-bold mb-6">관련 기술</h3>
                                     <div className="flex flex-wrap gap-3">
                                         {post.tags.map(tag => (
                                             <Link key={tag} href={`/blog?q=${tag}`} className="px-4 py-2 bg-secondary/10 hover:bg-primary/10 text-muted-foreground hover:text-primary border border-transparent hover:border-primary/20 rounded-lg text-sm transition-all font-medium">
