@@ -44,7 +44,7 @@
         },
         "badge": "새로운 기회와 협업을 기다립니다",
         "scroll": "아래로 스크롤",
-        "role": "Embedded AI & Robotics Engineering",
+        "role": "임베디드 AI · 로보틱스 엔지니어링",
         "description": "<span class='text-primary font-semibold'>센싱</span>, <span class='text-secondary font-semibold'>엣지 지능</span>, <span class='text-accent font-semibold'>결정론적 제어</span>가 만나는 지점에서 버티는 시스템을 만듭니다."
     },
     "about": {
@@ -71,7 +71,7 @@
             "bridging": "시뮬레이션과 실제 하드웨어를 잇습니다.",
             "integration": "데이터 수집과 임베디드 펌웨어부터 ROS 2 주행, 운용 대시보드까지 전체 시스템을 연결합니다.",
             "signature": "Famouxsss",
-            "role": "Embedded AI & Robotics Engineering",
+            "role": "임베디드 AI · 로보틱스 엔지니어링",
             "aboutMe": "나에 대하여",
             "scroll": "스크롤하여 살펴보기",
             "shortStory": "나의 짧은 이야기"
@@ -482,7 +482,10 @@
             "applied-ai": "응용 AI",
             "software-development": "소프트웨어 개발",
             "about-me": "나에 대하여",
-            "more": "더 보기"
+            "more": "더 보기",
+            "Embedded AI": "임베디드 AI",
+            "공간 데이터": "공간 데이터",
+            "사이버 방어": "사이버 방어"
         }
     },
     "gallery": {

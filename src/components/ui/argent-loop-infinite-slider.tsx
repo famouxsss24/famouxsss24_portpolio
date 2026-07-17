@@ -139,6 +139,7 @@ export function ArgentLoopInfiniteSlider() {
             pointer-events: none;
         }
         .minimap-bar-outer {
+            --preview-width: min(440px, 40vw);
             width: 85vw;
             height: 250px;
             background: white !important;
@@ -157,7 +158,7 @@ export function ArgentLoopInfiniteSlider() {
             left: 50%;
             top: 0;
             transform: translateX(-50%);
-            width: 440px;
+            width: var(--preview-width);
             height: 100%;
             overflow: hidden;
             z-index: 10;
@@ -228,6 +229,14 @@ export function ArgentLoopInfiniteSlider() {
         }
         .minimap-item-info-row:nth-child(2) p { color: #666; font-weight: 700; }
         .minimap-item-info-row:nth-child(3) p { color: #999; font-weight: 500; font-size: 9.5px; text-transform: lowercase; }
+        .minimap-project-title,
+        .minimap-project-description {
+            width: calc((100% - var(--preview-width)) / 2 - 0.75rem);
+            max-width: none;
+        }
+        .minimap-project-title {
+            font-size: clamp(1rem, 1.65vw, 1.5rem);
+        }
         
         /* DEFAULT (Light Mode) Base State */
         .custom-btn {
@@ -352,7 +361,7 @@ export function ArgentLoopInfiniteSlider() {
                         <div key={i} className="minimap-item-info" style={{ top: `${i * 250}px` }}>
                           <div className="minimap-item-info-row">
                             <p className="font-medium opacity-100">{num}</p>
-                            <h4 className="text-xl md:text-2xl font-medium tracking-tight uppercase text-right max-w-[45%] leading-tight">
+                            <h4 className="minimap-project-title font-medium tracking-tight uppercase text-right leading-tight">
                               {data.title}
                             </h4>
                           </div>
@@ -361,7 +370,7 @@ export function ArgentLoopInfiniteSlider() {
                             <p className="font-medium tabular-nums text-neutral-600">{data.year}</p>
                           </div>
                           <div className="minimap-item-info-row">
-                            <p className="lowercase opacity-80 font-medium leading-relaxed max-w-[35%] text-[10px]">
+                            <p className="minimap-project-description lowercase opacity-80 font-medium leading-relaxed text-[10px]">
                               {data.description}
                             </p>
                             <Link 
@@ -393,7 +402,7 @@ export function ArgentLoopInfiniteSlider() {
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="custom-btn-github hover:scale-110 active:scale-95 transition-transform shadow-xl block"
-                      title="GitHub Profile"
+                      title="GitHub 프로필"
                     >
                       <Github className="w-6 h-6" />
                     </a>

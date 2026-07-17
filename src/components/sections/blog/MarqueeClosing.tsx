@@ -99,14 +99,14 @@ export const MarqueeClosing = ({ isLowPowerMode: parentLowPowerMode }: { isLowPo
                         "text-6xl md:text-8xl font-black tracking-tighter drop-shadow-2xl pb-4 leading-tight",
                         isDark ? "text-transparent bg-clip-text bg-gradient-to-b from-white to-white/60" : "text-foreground"
                     )}>
-                        Ready to Build?
+                        함께 만들어 볼까요?
                     </h2>
 
                     <p className={cn(
                         "text-xl md:text-2xl font-light leading-relaxed max-w-2xl drop-shadow-md pb-2",
                         isDark ? "text-white/70" : "text-muted-foreground font-medium"
                     )}>
-                        I'm always open to discussing product design work or partnership opportunities. Let's create something extraordinary together.
+                        임베디드 AI와 로보틱스, 데이터 시스템에 관한 아이디어를 실제로 동작하는 결과까지 함께 만들고 싶습니다.
                     </p>
 
                     {/* Action Area: Newsletter & Navigation */}
@@ -124,7 +124,7 @@ export const MarqueeClosing = ({ isLowPowerMode: parentLowPowerMode }: { isLowPo
                             </div>
                             <input
                                 type="email"
-                                placeholder="Enter your email for updates..."
+                                placeholder="이메일을 입력해 주세요"
                                 className={cn(
                                     "w-full bg-transparent border-none focus:ring-0 px-4 py-2 outline-none text-sm font-medium",
                                     isDark ? "text-white placeholder:text-white/40" : "text-foreground placeholder:text-muted-foreground"
@@ -136,7 +136,7 @@ export const MarqueeClosing = ({ isLowPowerMode: parentLowPowerMode }: { isLowPo
                                     ? "bg-cyan-500 text-black hover:bg-cyan-400 hover:shadow-[0_0_20px_rgba(6,182,212,0.4)]"
                                     : "bg-foreground text-background hover:bg-primary shadow-xl shadow-primary/20"
                             )}>
-                                Join
+                                구독
                             </button>
                         </div>
 
@@ -146,14 +146,14 @@ export const MarqueeClosing = ({ isLowPowerMode: parentLowPowerMode }: { isLowPo
                                 "flex items-center gap-2 transition-colors",
                                 isDark ? "text-white/50 hover:text-cyan-400" : "text-muted-foreground hover:text-primary"
                             )}>
-                                <span>Contact Me</span>
+                                <span>연락하기</span>
                                 <ArrowUpRight className="w-3 h-3" />
                             </Link>
                             <Link href="/projects" className={cn(
                                 "flex items-center gap-2 transition-colors",
                                 isDark ? "text-white/50 hover:text-cyan-400" : "text-muted-foreground hover:text-primary"
                             )}>
-                                <span>View Projects</span>
+                                <span>프로젝트 보기</span>
                                 <ArrowUpRight className="w-3 h-3" />
                             </Link>
                         </div>

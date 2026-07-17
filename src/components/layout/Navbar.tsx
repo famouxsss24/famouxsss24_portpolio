@@ -41,13 +41,12 @@ function Clock() {
     );
 }
 
-// Sub-links for the "About" dropdown
-// Sub-links for the "About" dropdown
+// 소개 드롭다운의 하위 링크
 const useNavItems = () => {
     const t = useTranslations('navigation.menu');
     return [
         {
-            label: "About",
+            label: "소개",
             links: [
                 { label: t('achievements'), href: "/achievements", description: t('achievementsDesc') },
                 { label: t('skills'), href: "/skills", description: t('skillsDesc') },
@@ -200,7 +199,7 @@ export function Navbar() {
                                 whileHover={{ scale: 1.05 }}
                                 whileTap={{ scale: 0.95 }}
                                 className="p-2 md:p-2.5 rounded-full bg-muted/80 hover:bg-muted transition-colors"
-                                aria-label="Focus mode"
+                                aria-label="GitHub 프로필 열기"
                             >
                                 <Link href="https://github.com/famouxsss24" target="_blank" rel="noopener noreferrer">
                                     <Focus className="w-4 h-4" />

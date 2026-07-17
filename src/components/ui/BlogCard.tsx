@@ -31,26 +31,34 @@ export function BlogCard({ post, index, isHovered, isLowPowerMode }: BlogCardPro
                     isHovered ? "border-primary/40 shadow-2xl scale-[1.01]" : "border-foreground/10"
                 )}
             >
-                {/* Immersive Background Image */}
+                {/* 원본 비율을 보존하고, 남는 공간은 동일 이미지의 블러로 채운다. */}
+                <Image
+                    src={post.image}
+                    alt=""
+                    aria-hidden="true"
+                    fill
+                    className="object-cover scale-110 blur-2xl opacity-50"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                />
                 <Image
                     src={post.image}
                     alt={post.title}
                     fill
                     className={cn(
-                        "object-cover transition-transform duration-1000",
-                        isHovered ? "scale-105" : "scale-100"
+                        "z-[1] object-contain transition-transform duration-1000",
+                        isHovered ? "scale-[1.025]" : "scale-100"
                     )}
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
 
                 {/* Permanent Gradient Overlay for Legibility */}
                 <div className={cn(
-                    "absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent transition-opacity duration-700",
+                    "absolute inset-0 z-[2] bg-gradient-to-t from-black/90 via-black/35 to-transparent transition-opacity duration-700",
                     isHovered ? "opacity-95" : "opacity-70"
                 )} />
 
                 {/* Integrated Content Overlay */}
-                <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-8">
+                <div className="absolute inset-0 z-[3] flex flex-col justify-end p-6 md:p-8">
                     {/* Title (Always visible, clean, first in order) */}
                     <h3 className={cn(
                         "text-2xl lg:text-3xl font-black text-white transition-all leading-[1.1] tracking-tighter drop-shadow-lg",
@@ -72,7 +80,7 @@ export function BlogCard({ post, index, isHovered, isLowPowerMode }: BlogCardPro
                                 {t(`categories.${post.category}`)}
                             </span>
                             <span className="text-[10px] font-bold text-white/60 uppercase tracking-widest">
-                                {new Date(post.date).toLocaleDateString('id-ID', { day: '2-digit', month: 'long', year: 'numeric' })}
+                                {new Date(post.date).toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' })}
                             </span>
                         </div>
                     </div>

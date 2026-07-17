@@ -225,7 +225,7 @@ export default function CardNav({
         return () => document.removeEventListener('mousedown', handleClickOutside);
     }, []);
 
-    const aboutItem = items.find(i => i.label === "About") || items[0];
+    const aboutItem = items[0];
     const allHrefs = ['/projects', '/experience', '/skills', '/achievements', '/blog', '/gallery'];
     const isActive = useMemo(() => {
         return allHrefs.some(href => pathname === href || pathname.startsWith(`${href}/`));

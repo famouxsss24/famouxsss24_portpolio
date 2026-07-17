@@ -77,6 +77,9 @@ export function FeatCard({ title, description, children, className = "", innerCl
 }
 
 /* ── Card 1: Featured Carousel ── */
+const getBlogCategoryLabel = (category: string) =>
+  category === 'Embedded AI' ? '임베디드 AI' : category.replace(/-/g, ' ');
+
 function FeaturedVisual({ posts, currentSlide, isLowPowerMode }: any) {
   const currentPost = posts[currentSlide];
   return (
@@ -93,10 +96,18 @@ function FeaturedVisual({ posts, currentSlide, isLowPowerMode }: any) {
         >
           <Image
             src={currentPost.image}
+            alt=""
+            aria-hidden="true"
+            fill
+            sizes="(max-width: 1024px) 100vw, 800px"
+            className="object-cover scale-110 blur-2xl opacity-45"
+          />
+          <Image
+            src={currentPost.image}
             alt={currentPost.title}
             fill
             sizes="(max-width: 1024px) 100vw, 800px"
-            className="object-cover opacity-60 grayscale-[30%] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-110"
+            className="object-contain opacity-75 grayscale-[15%] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-[1.025]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
         </motion.div>
@@ -115,7 +126,7 @@ function FeaturedVisual({ posts, currentSlide, isLowPowerMode }: any) {
               대표 글
             </span>
             <span className="text-[9px] font-bold text-foreground dark:text-foreground uppercase tracking-widest bg-background/80 backdrop-blur-sm px-2 py-0.5 rounded-full shadow-sm">
-              {currentPost.category.replace(/-/g, ' ')}
+              {getBlogCategoryLabel(currentPost.category)}
             </span>
           </div>
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-black text-foreground mb-4 leading-tight tracking-tight drop-shadow-md">
@@ -196,7 +207,7 @@ function StatsVisual({ categoryStats }: { categoryStats: { name: string, count: 
                     <span className="text-[8px] font-mono font-bold text-emerald-500">
                       {s.trend}
                     </span>
-                    <span className="text-[8px] text-muted-foreground/50 font-mono">new</span>
+                    <span className="text-[8px] text-muted-foreground/50 font-mono">새 글</span>
                   </div>
                 </div>
 
@@ -412,7 +423,7 @@ function RecentPublicationsVisual({ blogs }: { blogs: any[] }) {
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2">
                   <span className={`font-mono font-semibold text-foreground leading-none uppercase truncate max-w-[100px] ${isActive ? "text-[11px]" : "text-[10px]"}`}>
-                    {l.category.replace(/-/g, ' ')}
+                    {getBlogCategoryLabel(l.category)}
                   </span>
                   <span className={`font-mono uppercase tracking-wider rounded px-1.5 py-0.5 ${si.bg} ${si.color} ${isActive ? "text-[8px]" : "text-[7px]"}`}>
                     {l.status}
@@ -562,7 +573,7 @@ export const BentoHero = ({ isLowPowerMode }: { isLowPowerMode?: boolean }) => {
   const categoryStats = Array.from(new Set(portfolioData.blogs.map(blog => blog.category)))
     .slice(0, 4)
     .map(cat => ({
-      name: cat,
+      name: getBlogCategoryLabel(cat),
       count: portfolioData.blogs.filter(b => b.category === cat).length
     }));
 

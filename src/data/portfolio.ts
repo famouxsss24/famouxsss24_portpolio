@@ -5,7 +5,7 @@ const avatar = '/about/famouxsss.webp';
 export const portfolioData: PortfolioData = {
     personal: {
         name: '유명현 · Yoo Myeonghyun',
-        title: 'Embedded AI & Robotics Engineering',
+        title: '임베디드 AI · 로보틱스 엔지니어링',
         subtitle: 'GPS와 통신이 끊겨도 임무를 이어 가는 임베디드 시스템을 만듭니다.',
         bio: '광운대학교 정보융합학부에서 지능형로봇을 복수전공하며, 센서와 임베디드 제어부터 자율주행·시뮬레이션·운용 UI까지 하나의 시스템으로 연결합니다. 끊긴 전장에서도 멈추지 않는 통합 운용체계를 만드는 것이 목표입니다.',
         avatar,

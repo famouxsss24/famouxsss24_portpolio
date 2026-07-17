@@ -21,21 +21,21 @@ export const BlogBento = () => {
                     {/* Header Block - Left Side */}
                     <Block className="col-span-12 md:col-span-4">
                         <img
-                            src="https://api.dicebear.com/8.x/lorelei-neutral/svg?seed=John"
-                            alt="avatar"
+                            src="/about/famouxsss.webp"
+                            alt="유명현 프로필"
                             className="mb-3 size-12 rounded-full"
                         />
                         <h1 className="mb-4 text-xl font-medium leading-tight">
-                            Hi, I'm Tom.{" "}
+                            안녕하세요, 유명현입니다.{" "}
                             <span className="text-muted-foreground">
-                                I build cool websites like this one.
+                                끊김에도 버티는 임베디드 AI와 로보틱스 시스템을 만듭니다.
                             </span>
                         </h1>
                         <a
                             href={`mailto:${portfolioData.personal.email}`}
                             className="flex items-center gap-1 text-red-400 hover:underline text-sm"
                         >
-                            Contact me <FiArrowRight />
+                            연락하기 <FiArrowRight />
                         </a>
                     </Block>
 
@@ -101,11 +101,11 @@ export const BlogBento = () => {
                     {/* About Block */}
                     <Block className="col-span-12 text-base leading-relaxed">
                         <p>
-                            <span className="text-foreground font-medium">My passion is building innovative solutions.</span>{" "}
+                            <span className="text-foreground font-medium">아이디어를 실제로 동작하는 시스템으로 구현합니다.</span>{" "}
                             <span className="text-muted-foreground">
-                                An Embedded AI and Robotics engineer connecting sensors, efficient inference, ROS 2 navigation, real-time control, and operational interfaces.
-                                Currently focused on resilient autonomy for GPS- or communication-denied environments.
-                                Experienced in taking systems from simulation and data pipelines to edge hardware and deployed software.
+                                센서와 경량 추론, ROS 2 내비게이션, 실시간 제어와 운용 인터페이스를 하나의 흐름으로 연결합니다.
+                                현재는 GPS나 통신이 끊긴 환경에서도 견디는 자율 시스템에 집중하고 있습니다.
+                                시뮬레이션과 데이터 파이프라인부터 엣지 하드웨어와 배포 소프트웨어까지 직접 다룹니다.
                             </span>
                         </p>
                     </Block>
@@ -118,21 +118,21 @@ export const BlogBento = () => {
 
                     {/* Newsletter Block */}
                     <Block className="col-span-12 md:col-span-9" id="newsletter">
-                        <p className="mb-3 text-base">Join my mailing list</p>
+                        <p className="mb-3 text-base">새 기술 기록 받아보기</p>
                         <form
                             onSubmit={(e) => e.preventDefault()}
                             className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2"
                         >
                             <input
                                 type="email"
-                                placeholder="Enter your email"
+                                placeholder="이메일을 입력해 주세요"
                                 className="w-full rounded border border-border bg-card px-3 py-1.5 transition-colors focus:border-primary focus:outline-0"
                             />
                             <button
                                 type="submit"
                                 className="flex items-center justify-center gap-2 whitespace-nowrap rounded bg-foreground px-3 py-2 text-sm font-medium text-background transition-colors hover:bg-foreground/90"
                             >
-                                <FiMail /> Join the list
+                                <FiMail /> 구독하기
                             </button>
                         </form>
                     </Block>

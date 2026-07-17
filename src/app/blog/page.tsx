@@ -214,7 +214,7 @@ function BlogContent() {
                                         )}
                                     >
                                         <span className="relative">
-                                            {cat === 'all' ? '전체 기술 기록' : cat}
+                                            {cat === 'all' ? '전체 기술 기록' : t(`categories.${cat}`)}
 
                                             {/* Animated Underline Indicator */}
                                             {selectedCategory === cat && (
@@ -254,7 +254,7 @@ function BlogContent() {
                                                 ? "bg-foreground text-background shadow-md"
                                                 : "text-muted-foreground hover:text-foreground hover:bg-foreground/10"
                                         )}
-                                        aria-label="Grid View"
+                                        aria-label="격자 보기"
                                     >
                                         <LayoutGrid size={18} />
                                     </button>
@@ -266,7 +266,7 @@ function BlogContent() {
                                                 ? "bg-foreground text-background shadow-md"
                                                 : "text-muted-foreground hover:text-foreground hover:bg-foreground/10"
                                         )}
-                                        aria-label="List View"
+                                        aria-label="목록 보기"
                                     >
                                         <List size={18} />
                                     </button>
@@ -347,10 +347,10 @@ function BlogContent() {
                         >
                             <div className="flex flex-col items-center text-center -translate-x-1/2 -translate-y-1/2 leading-[1.1]">
                                 <span className="text-[35px] font-black text-white uppercase tracking-[0.2em] drop-shadow-md">
-                                    Read
+                                    기록
                                 </span>
                                 <span className="text-[35px] font-black text-white uppercase tracking-[0.2em] drop-shadow-md">
-                                    Detail
+                                    보기
                                 </span>
                             </div>
                         </motion.div>
@@ -376,8 +376,8 @@ function BlogContent() {
                                         link: `/blog/${post.slug}`,
                                         text: post.title,
                                         image: post.image,
-                                        category: post.category,
-                                        date: new Date(post.date).toLocaleDateString('en-US', { day: '2-digit', month: 'short', year: 'numeric' }).toUpperCase()
+                                        category: t(`categories.${post.category}`),
+                                        date: new Date(post.date).toLocaleDateString('ko-KR', { year: 'numeric', month: 'short', day: 'numeric' })
                                     }))}
                                 />
                             </div>
@@ -391,7 +391,7 @@ function BlogContent() {
                                     disabled={currentPage === 1}
                                     className="text-[18px] font-bold uppercase tracking-[0.2em] text-muted-foreground/40 hover:text-foreground disabled:opacity-0 transition-all duration-300"
                                 >
-                                    PREV
+                                    이전
                                 </button>
 
                                 <div className="flex items-center gap-8">
@@ -422,7 +422,7 @@ function BlogContent() {
                                     disabled={currentPage === totalPages}
                                     className="text-[18px] font-bold uppercase tracking-[0.2em] text-muted-foreground/40 hover:text-foreground disabled:opacity-0 transition-all duration-300"
                                 >
-                                    NEXT
+                                    다음
                                 </button>
                             </div>
                         )}

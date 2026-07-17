@@ -204,7 +204,7 @@ export function Footer() {
                                             >
                                                 {copyrightIndex === 0
                                                     ? `${portfolioData.personal.name}.`
-                                                    : "All rights reserved."}
+                                                    : "모든 권리 보유."}
                                             </motion.span>
                                         )}
                                     </AnimatePresence>
@@ -338,7 +338,7 @@ export function Footer() {
                                     <div className="w-full grid grid-cols-4 gap-x-[5vw] gap-y-[4vh]">
                                         <FooterColumn title={t('links')}>
                                             <FooterLink href="/">{tNav('home')}</FooterLink>
-                                            <FooterLink href="/experience">Journey</FooterLink>
+                                            <FooterLink href="/experience">여정</FooterLink>
                                             <FooterLink href="/contact">{tNav('contact')}</FooterLink>
                                             <AboutHoverMenu tNav={tNav} onExpandChange={setIsAboutExpanded} />
                                         </FooterColumn>
