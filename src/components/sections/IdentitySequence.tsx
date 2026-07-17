@@ -11,6 +11,7 @@ import { BrandScroller, BrandScrollerReverse } from "@/components/ui/brand-scrol
 import { cn } from "@/lib/utils";
 import { ArrowUpRight } from "lucide-react";
 import MagneticEffect from "@/components/ui/MagneticEffect";
+import Link from "next/link";
 
 const BlurInUpText = ({ text, animate }: { text: string; animate: boolean }) => {
     const words = text.split(" ");
@@ -129,7 +130,7 @@ export const IdentitySequence = ({ scrollYProgress, isVisible }: IdentitySequenc
                 {/* Center Unified Action - Magnetic Group */}
                 <div className="mb-16 pointer-events-auto">
                     <MagneticEffect>
-                        <div className="group flex items-center gap-2 cursor-pointer">
+                        <Link href="/experience" className="group flex items-center gap-2 cursor-pointer" aria-label="엔지니어링 여정 보기">
                             <div className="relative px-10 py-5 rounded-full bg-black dark:bg-white group-hover:bg-[#c1e44a] dark:group-hover:bg-[#c1e44a] overflow-hidden transition-all duration-500 shadow-lg group-hover:shadow-[0_0_30px_rgba(193,228,74,0.3)]">
                                 <div className="relative z-10 h-7 overflow-hidden">
                                     <div className="flex flex-col transition-transform duration-500 ease-out group-hover:-translate-y-1/2">
@@ -151,7 +152,7 @@ export const IdentitySequence = ({ scrollYProgress, isVisible }: IdentitySequenc
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        </Link>
                     </MagneticEffect>
                 </div>
 
@@ -289,7 +290,7 @@ export const IdentitySequence = ({ scrollYProgress, isVisible }: IdentitySequenc
                     >
                         <div className="px-8 md:px-16 lg:px-24 mb-6">
                             <h4 className="text-lg md:text-xl uppercase tracking-[0.15em] font-bold text-zinc-500 dark:text-zinc-400">
-                                Tech Stack & Ecosystem
+                                기술 스택 & 개발 환경
                             </h4>
                         </div>
                         <BrandScroller />

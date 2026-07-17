@@ -1,5 +1,5 @@
 import * as React from "react";
-import { motion, useScroll, useTransform, useSpring } from "framer-motion";
+import { motion, useReducedMotion, useScroll, useTransform, useSpring } from "framer-motion";
 import { ArrowRight, ChevronDown, Github, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
@@ -12,53 +12,56 @@ interface ProjectData {
   year: string;
   description: string;
   slug: string;
+  video?: string;
 }
 
 const PROJECT_DATA: ProjectData[] = [
   {
     title: "DAH — Team Flawless",
     image: "/project/famouxsss/dah.webp",
-    category: "Cyber Defense Simulation",
+    category: "사이버 방어 시뮬레이션",
     year: "2026",
-    description: "Red/Blue AI combat with observation-integrity defense.",
+    description: "관측 무결성을 지키는 Red/Blue AI 전투 시뮬레이션.",
     slug: "dah-flawless"
   },
   {
     title: "ROLAB Autonomous UGV",
     image: "/project/famouxsss/rolab.webp",
-    category: "Robotics",
+    category: "자율로봇",
     year: "2026",
-    description: "GPS-denied autonomous navigation with ROS 2.",
+    description: "ROS 2 기반의 GPS 두절 환경 자율주행 UGV.",
     slug: "rolab-autonomous-ugv"
   },
   {
     title: "Gneulro",
     image: "/project/famouxsss/gneulro.webp",
-    category: "Spatial Data",
+    category: "공간 데이터",
     year: "2026",
-    description: "Building-shadow calculation for shaded walking routes.",
+    description: "건물 그림자를 계산해 그늘이 많은 길을 안내합니다.",
     slug: "gneulro"
   },
   {
     title: "D4D — Defense EWS",
     image: "/project/famouxsss/d4d.webp",
-    category: "Risk Visualization",
+    category: "위험 시각화",
     year: "2026",
-    description: "Six-axis, 37-indicator supply-chain early warning.",
+    description: "6개 위험 축과 37개 지표로 공급망 위험을 조기 탐지합니다.",
     slug: "d4d-ews"
   },
   {
     title: "Raspberry Pi 5 RC Car",
     image: "/project/famouxsss/rc-car.webp",
-    category: "Embedded AI",
+    category: "임베디드 AI",
     year: "2026",
-    description: "INT8 edge inference at 30 FPS on Raspberry Pi 5.",
+    description: "Raspberry Pi 5에서 30 FPS로 달리는 자율주행 RC카.",
+    video: "/project/famouxsss/rc-car-demo.mp4",
     slug: "rc-car-embedded-ai"
   },
 ];
 
 export function ArgentLoopInfiniteSlider() {
   const containerRef = React.useRef<HTMLDivElement>(null);
+  const prefersReducedMotion = useReducedMotion();
   
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -163,13 +166,30 @@ export function ArgentLoopInfiniteSlider() {
             position: absolute;
             width: 100%;
             height: 100%;
-            padding: 0.8rem 0;
+            padding: 0.8rem;
             overflow: hidden;
             display: flex;
             align-items: center;
             justify-content: center;
+            background: #eef0ed;
         }
-        .minimap-img-item img {
+        .minimap-media-bg {
+            position: absolute;
+            inset: 0.8rem;
+            width: calc(100% - 1.6rem);
+            height: calc(100% - 1.6rem);
+            object-fit: cover;
+            filter: blur(14px) brightness(0.72);
+            transform: scale(1.08);
+            opacity: 0.38;
+        }
+        .minimap-media-main {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: transparent;
             display: block;
             margin: 0;
             will-change: transform;
@@ -304,7 +324,22 @@ export function ArgentLoopInfiniteSlider() {
                   <motion.div style={{ y: contentInternalY }} className="w-full h-full relative">
                     {PROJECT_DATA.map((data, i) => (
                       <div key={i} className="minimap-img-item" style={{ top: `${i * 250}px` }}>
-                        <img src={data.image} alt={data.title} className="block w-full h-full object-cover" />
+                        <img src={data.image} alt="" aria-hidden="true" className="minimap-media-bg" />
+                        {data.video ? (
+                          <video
+                            className="minimap-media-main"
+                            src={data.video}
+                            poster={data.image}
+                            autoPlay={!prefersReducedMotion}
+                            loop
+                            muted
+                            playsInline
+                            preload="metadata"
+                            aria-label={`${data.title} 주행 영상`}
+                          />
+                        ) : (
+                          <img src={data.image} alt={data.title} className="minimap-media-main" />
+                        )}
                       </div>
                     ))}
                   </motion.div>
@@ -333,7 +368,7 @@ export function ArgentLoopInfiniteSlider() {
                                 href={`/projects/${data.slug}`} 
                                 className="pointer-events-auto font-medium text-[10px] opacity-60 hover:opacity-100 hover:text-black transition-all duration-300 text-right group/link"
                             >
-                              <span className="border-b border-black/10 group-hover/link:border-black pb-1">View More</span>
+                              <span className="border-b border-black/10 group-hover/link:border-black pb-1">자세히 보기</span>
                             </Link>
                           </div>
                         </div>
@@ -367,7 +402,7 @@ export function ArgentLoopInfiniteSlider() {
                   <MagneticEffect>
                     <div className="group-projects flex items-center gap-2">
                       <Link href="/projects" className="custom-btn group-hover:scale-105 active:scale-95 group-hover:shadow-[0_0_30px_rgba(193,228,74,0.3)]">
-                        View More
+                        프로젝트 더 보기
                       </Link>
                       <Link href="/projects" className="custom-btn-arrow group-hover:scale-110 active:scale-95 transition-transform shadow-xl">
                         <ArrowUpRight className="w-6 h-6 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -384,7 +419,7 @@ export function ArgentLoopInfiniteSlider() {
           style={{ opacity: useTransform(smoothProgress, [0, 0.05, projectArea, projectArea + 0.05], [0, 1, 1, 0]) }}
           className="slide-overlay"
         >
-           <span className="text-foreground/40 font-mono text-[10px] tracking-[0.5em] uppercase">Page</span>
+           <span className="text-foreground/40 font-mono text-[10px] tracking-[0.5em] uppercase">프로젝트</span>
            <div className="slide-line bg-foreground/10">
               <motion.div 
                 className="slide-progress bg-foreground" 

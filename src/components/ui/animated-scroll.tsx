@@ -15,7 +15,7 @@ const pages = [
         leftContent: null,
         rightContent: {
             heading: 'Embedded Intelligence',
-            description: 'Optimizing perception models for edge devices and measuring the result on real hardware, from quantization and computer vision to real-time inference loops.',
+            description: '엣지 디바이스에 맞게 인식 모델을 최적화하고, 양자화·컴퓨터 비전부터 실시간 추론 루프까지 실제 하드웨어에서 검증합니다.',
             skills: ["YOLOv11", "TFLite INT8", "OpenCV", "Edge Inference", "Raspberry Pi", "Python"],
             hoverColor: "bg-red-600/10"
         },
@@ -27,7 +27,7 @@ const pages = [
         rightComponent: <Loader type="software" />,
         leftContent: {
             heading: 'Robotics & Control',
-            description: 'Building the navigation and lower-level foundations for autonomous machines, with sensor pipelines, ROS 2, SLAM, Nav2, and deterministic control.',
+            description: '센서 파이프라인, ROS 2, SLAM, Nav2와 결정론적 제어를 연결해 자율기계의 주행·하위 제어 기반을 구축합니다.',
             skills: ["ROS 2", "SLAM", "Nav2", "C++", "FreeRTOS", "Sensor Fusion"],
             hoverColor: "bg-blue-600/10"
         },
@@ -40,15 +40,15 @@ const pages = [
         leftContent: null,
         rightContent: {
             heading: 'Systems Integration',
-            description: 'Connecting simulation, spatial data, APIs, dashboards, and hardware so a complex system can be tested, understood, and operated end to end.',
+            description: '시뮬레이션, 공간 데이터, API, 대시보드와 하드웨어를 연결해 복잡한 시스템을 끝까지 시험·이해·운용할 수 있게 만듭니다.',
             skills: ["Isaac Sim", "FastAPI", "PostGIS", "Visualization", "Testing", "Teamwork"],
             hoverColor: "bg-purple-600/10"
         },
     },
     {
         isBridge: true,
-        heading: 'Explore the systems, measurements, and decisions behind the work',
-        subheading: 'SCROLL TO EXPLORE',
+        heading: '시스템을 만든 과정과 측정 결과, 그 안의 판단을 살펴보세요',
+        subheading: '스크롤하여 살펴보기',
     }
 ];
 
@@ -237,7 +237,7 @@ function BridgeSlide({ page, isActive, scrollProgress, index }: { page: any, isA
         >
             <motion.div style={{ y }} className="space-y-16 max-w-[1200px] w-full px-[5%]">
                 <h2 className="text-4xl md:text-5xl lg:text-7xl font-medium tracking-tight text-foreground dark:text-white leading-[1.1] font-sans">
-                    <HoverScrambleText text={"Explore the systems, measurements, and decisions \nbehind the work"} />
+                    <HoverScrambleText text={"시스템을 만든 과정과 측정 결과,\n그 안의 판단을 살펴보세요"} />
                 </h2>
                 <div className="flex flex-col items-center gap-6 opacity-30 pt-10">
                     <span className="text-[11px] font-mono font-bold tracking-[0.5em] uppercase text-foreground dark:text-white">
@@ -305,7 +305,7 @@ function EditorialContent({ content, index }: { content: any, index: number }) {
             <div className="space-y-6">
                 <div className="flex items-center gap-6">
                     <span className="text-[11px] font-mono font-black tracking-[0.5em] text-primary uppercase opacity-60">
-                        FEATURE — 0{index + 1}
+                        핵심 역량 — 0{index + 1}
                     </span>
                     <div className="h-[1px] w-12 bg-primary/20" />
                 </div>

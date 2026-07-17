@@ -112,7 +112,7 @@ function FeaturedVisual({ posts, currentSlide, isLowPowerMode }: any) {
         >
           <div className="flex items-center gap-3 mb-4">
             <span className="px-2.5 py-0.5 bg-foreground text-background text-[9px] font-black uppercase tracking-widest rounded-full">
-              Featured
+              대표 글
             </span>
             <span className="text-[9px] font-bold text-foreground dark:text-foreground uppercase tracking-widest bg-background/80 backdrop-blur-sm px-2 py-0.5 rounded-full shadow-sm">
               {currentPost.category.replace(/-/g, ' ')}
@@ -128,7 +128,7 @@ function FeaturedVisual({ posts, currentSlide, isLowPowerMode }: any) {
               href={`/blog/${currentPost.slug}`}
               className="flex items-center gap-2 text-[10px] font-black text-foreground hover:text-primary transition-colors uppercase tracking-[0.2em] bg-background/80 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-sm"
             >
-              Explore Story <ArrowUpRight className="w-3 h-3" />
+              기록 보기 <ArrowUpRight className="w-3 h-3" />
             </Link>
             <div className="flex gap-1.5 hidden sm:flex">
               {posts.map((_: any, i: number) => (
@@ -151,7 +151,7 @@ function FeaturedVisual({ posts, currentSlide, isLowPowerMode }: any) {
 /* ── Card 2: Stats Monitor ── */
 function StatsVisual({ categoryStats }: { categoryStats: { name: string, count: number }[] }) {
   const bars = [45, 75, 35, 85, 60, 95, 50];
-  const days = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"];
+  const days = ["월", "화", "수", "목", "금", "토", "일"];
   const [activeIdx, setActiveIdx] = useState(0);
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
 
@@ -166,8 +166,8 @@ function StatsVisual({ categoryStats }: { categoryStats: { name: string, count: 
     <div className="w-full h-full flex flex-col gap-3.5 justify-between p-2">
       <div className="flex gap-4 pt-[0.625rem] pr-[0.625rem] pb-0.5 pl-0.5">
         {[
-          { label: "Total Articles", value: "10+", trend: "+2" },
-          { label: "Categories", value: "4", trend: "All" },
+          { label: "전체 기록", value: `${portfolioData.blogs.length}`, trend: "+" },
+          { label: "분류", value: "3", trend: "전체" },
         ].map((s, i) => {
           const isActive = i === activeIdx || hoveredIdx === i;
 
@@ -333,8 +333,8 @@ function RecentPublicationsVisual({ blogs }: { blogs: any[] }) {
   const logs = blogs.slice(0, 7).map((b, i) => ({
     category: b.category,
     title: b.title,
-    status: i === 0 ? "recent" : "published",
-    t: new Date(b.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
+    status: i === 0 ? "최신" : "발행",
+    t: new Date(b.date).toLocaleDateString('ko-KR', { month: 'short', day: 'numeric' })
   }));
 
   const [activeIdx, setActiveIdx] = useState(0);
@@ -365,7 +365,7 @@ function RecentPublicationsVisual({ blogs }: { blogs: any[] }) {
     <div className="w-full h-full relative flex items-center justify-center overflow-hidden py-4">
       {logs.map((l, i) => {
         const slot = getSlot(i);
-        const si = STATUS_ICONS[l.status] || STATUS_ICONS.published;
+        const si = l.status === '최신' ? STATUS_ICONS.recent : STATUS_ICONS.published;
         const abs = Math.abs(slot);
         const isActive = slot === 0;
         const isVisible = abs <= 3; // Show 7 items
@@ -498,7 +498,7 @@ function ProjectsVisual() {
                   </div>
                   <div className="flex flex-col">
                     <h4 className="font-bold text-sm text-foreground tracking-tight leading-none truncate w-[130px]">{p.title}</h4>
-                    <span className="text-[10px] text-muted-foreground mt-1.5 font-mono uppercase tracking-widest">{new Date(p.startDate).getFullYear()} • {p.status || "Completed"}</span>
+                    <span className="text-[10px] text-muted-foreground mt-1.5 font-mono uppercase tracking-widest">{new Date(p.startDate).getFullYear()} • {p.status === 'ongoing' ? '진행 중' : p.status === 'planned' ? '예정' : '완료'}</span>
                   </div>
                 </div>
                 <div className={`p-1.5 rounded-full bg-foreground/5 opacity-0 group-hover:opacity-100 transition-opacity ${!isTop && 'hidden'}`}>
@@ -588,20 +588,20 @@ export const BentoHero = ({ isLowPowerMode }: { isLowPowerMode?: boolean }) => {
 
   const CARDS = [
     {
-      title: "Featured Publication",
-      description: "Our latest architectural blueprints and engineering reflections.",
+      title: "대표 기술 기록",
+      description: "최근 설계 과정과 엔지니어링 판단을 기록했습니다.",
       visual: <FeaturedVisual posts={featuredPosts} currentSlide={currentSlide} isLowPowerMode={isLowPowerMode} />,
       colSpan: "lg:col-span-2",
       height: "h-[480px]",
     },
     {
-      title: "The Gallery",
-      description: "Curated milestones of the engineering journey.",
+      title: "작업 갤러리",
+      description: "프로젝트 여정의 중요한 현장을 선별했습니다.",
       visual: (
         <div className="p-2 w-full h-full pb-0 rounded-[14px] overflow-visible relative flex items-center justify-center">
           <div className="scale-[1.4] transform-gpu origin-center w-full h-full flex items-center justify-center">
             <AnimatedFolder
-              title="The Gallery"
+              title="작업 갤러리"
               className="w-full h-full"
               projects={(randomGalleryImages.length > 0
                 ? randomGalleryImages
@@ -612,7 +612,7 @@ export const BentoHero = ({ isLowPowerMode }: { isLowPowerMode?: boolean }) => {
               ).map((url, i) => ({
                 id: `gallery-img-${i}`,
                 image: url,
-                title: `Archive 0${i + 1}`
+                title: `기록 0${i + 1}`
               }))}
             />
           </div>
@@ -624,22 +624,22 @@ export const BentoHero = ({ isLowPowerMode }: { isLowPowerMode?: boolean }) => {
       innerClassName: "!overflow-visible hover:z-50"
     },
     {
-      title: "Publication Stats",
-      description: "Articles published across various engineering categories.",
+      title: "기술 기록 현황",
+      description: "분야별로 축적한 엔지니어링 문서입니다.",
       visual: <StatsVisual categoryStats={categoryStats} />,
       colSpan: "lg:col-span-1",
       height: "h-[420px]",
     },
     {
-      title: "Activity Feed",
-      description: "Real-time logs of latest published articles.",
+      title: "최근 기록",
+      description: "최근 발행한 기술 기록을 시간순으로 봅니다.",
       visual: <RecentPublicationsVisual blogs={portfolioData.blogs} />,
       colSpan: "lg:col-span-1",
       height: "h-[420px]",
     },
     {
-      title: "Featured Projects",
-      description: "Explore the latest engineered solutions and applications.",
+      title: "주요 프로젝트",
+      description: "최근 완성한 시스템과 적용 사례를 살펴봅니다.",
       visual: <ProjectsVisual />,
       colSpan: "lg:col-span-1",
       height: "h-[420px]",
@@ -684,9 +684,8 @@ export const BentoHero = ({ isLowPowerMode }: { isLowPowerMode?: boolean }) => {
             transition={{ delay: 0.8 }}
             className="text-[10px] md:text-xs font-medium text-muted-foreground/60 max-w-5xl text-center leading-relaxed tracking-wider uppercase"
           >
-            This archive serves as a living documentation of technical blueprints, architectural patterns, and engineering reflections.
-            All content is licensed under Creative Commons for educational use, bridging the gap between theory and implementation.
-            Interactive gallery items represent documented milestones of the engineering journey. © 2026 Famouxsss.
+            이 아카이브는 기술 설계, 구조와 엔지니어링 판단을 계속 축적하는 공간입니다.
+            갤러리는 실제 프로젝트 과정에서 남긴 기록으로 구성했습니다. © 2026 Famouxsss. 프로젝트별 라이선스는 각 저장소를 따릅니다.
           </motion.p>
         </div>
       </div>

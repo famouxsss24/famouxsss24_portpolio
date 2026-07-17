@@ -1,29 +1,29 @@
 {
     "navigation": {
-        "home": "Home",
-        "about": "About",
-        "projects": "Projects",
-        "experience": "Experience",
-        "skills": "Skills",
-        "achievements": "Achievements",
-        "blog": "Blog",
-        "gallery": "Gallery",
-        "contact": "Contact",
-        "resume": "Resume",
-        "tools": "Tools",
+        "home": "홈",
+        "about": "소개",
+        "projects": "프로젝트",
+        "experience": "여정",
+        "skills": "역량",
+        "achievements": "성과",
+        "blog": "기술 기록",
+        "gallery": "갤러리",
+        "contact": "연락",
+        "resume": "이력",
+        "tools": "도구",
         "menu": {
-            "achievements": "Achievements",
-            "achievementsDesc": "Certifications, awards, and milestones",
-            "skills": "Skills",
-            "skillsDesc": "Technologies and tools I work with",
-            "experience": "Experience",
-            "experienceDesc": "My professional journey and growth",
-            "projects": "Projects",
-            "projectsDesc": "A showcase of all my work",
-            "blog": "Blog",
-            "blogDesc": "Thoughts and technical explorations",
-            "gallery": "Gallery",
-            "galleryDesc": "Visual archive of media and projects"
+            "achievements": "성과",
+            "achievementsDesc": "자격·수상·주요 이정표",
+            "skills": "역량",
+            "skillsDesc": "사용하는 기술과 개발 도구",
+            "experience": "엔지니어링 여정",
+            "experienceDesc": "프로젝트로 이어진 성장 과정",
+            "projects": "프로젝트",
+            "projectsDesc": "완성한 시스템과 작업",
+            "blog": "기술 기록",
+            "blogDesc": "설계 판단과 구현 과정",
+            "gallery": "갤러리",
+            "galleryDesc": "프로젝트 현장의 시각 기록"
         },
         "shortcuts": {
             "volume1": "Volume I: Identity",
@@ -35,90 +35,90 @@
         }
     },
     "hero": {
-        "greeting": "Welcome to my digital space",
+        "greeting": "유명현의 엔지니어링 포트폴리오",
         "subtitle": "Embedded Systems • Edge AI • Robotics",
         "cta": {
-            "primary": "Explore Projects",
-            "secondary": "Get in Touch",
-            "exploreMore": "Explore More"
+            "primary": "프로젝트 보기",
+            "secondary": "연락하기",
+            "exploreMore": "더 알아보기"
         },
-        "badge": "Available for opportunities",
-        "scroll": "Scroll Down",
-        "role": "Embedded AI & Robotics Engineer",
-        "description": "Building resilient systems at the intersection of <span class='text-primary font-semibold'>sensing</span>, <span class='text-secondary font-semibold'>edge intelligence</span>, and <span class='text-accent font-semibold'>deterministic control</span>."
+        "badge": "새로운 기회와 협업을 기다립니다",
+        "scroll": "아래로 스크롤",
+        "role": "Embedded AI & Robotics Engineering",
+        "description": "<span class='text-primary font-semibold'>센싱</span>, <span class='text-secondary font-semibold'>엣지 지능</span>, <span class='text-accent font-semibold'>결정론적 제어</span>가 만나는 지점에서 버티는 시스템을 만듭니다."
     },
     "about": {
-        "title": "About Me",
-        "subtitle": "Embedded AI & Robotics Builder",
-        "description": "I connect sensors, embedded control, autonomous navigation, simulation, and operational interfaces into one resilient system.",
+        "title": "소개",
+        "subtitle": "임베디드 AI · 로보틱스 시스템 빌더",
+        "description": "센서, 임베디드 제어, 자율주행, 시뮬레이션과 운용 화면을 하나의 견고한 시스템으로 연결합니다.",
         "stats": {
-            "experience": "Years Learning",
-            "projects": "Projects Done",
-            "certifications": "Certifications",
-            "competitions": "Competitions"
+            "experience": "학습 기간",
+            "projects": "완성 프로젝트",
+            "certifications": "자격",
+            "competitions": "대회"
         },
-        "identity": "Identity Link Established",
+        "identity": "정체성 연결 완료",
         "architecting": "Engineering",
-        "digitalReality": "resilient autonomy",
+        "digitalReality": "회복탄력적 자율성",
         "leadIn": {
-            "label": "WHAT I DO",
-            "tagline": "CORE FOCUS",
-            "headlineAI": "Edge intelligence.",
-            "headlineData": "Reliable sensing.",
-            "headlineSoftware": "Deterministic control",
-            "thesis": "I build autonomous systems and the <span class='text-primary italic font-serif-elegant font-normal'>embedded foundations</span> that keep them operating when GPS or communications disappear.",
-            "scope": "Focusing on sensor-to-control pipelines, efficient edge inference, robotics integration, and interfaces that make system behavior observable.",
-            "bridging": "Bridging simulation and hardware.",
-            "integration": "From data acquisition and embedded firmware to ROS 2 navigation and operational dashboards, I connect the entire system.",
+            "label": "내가 만드는 것",
+            "tagline": "핵심 방향",
+            "headlineAI": "엣지의 지능.",
+            "headlineData": "신뢰할 수 있는 감지.",
+            "headlineSoftware": "결정론적 제어",
+            "thesis": "GPS와 통신이 사라져도 동작을 이어 가는 자율 시스템과 그 아래의 <span class='text-primary italic font-serif-elegant font-normal'>임베디드 기반</span>을 만듭니다.",
+            "scope": "센서-제어 파이프라인, 효율적인 엣지 추론, 로보틱스 통합과 시스템 상태를 관찰할 수 있는 인터페이스에 집중합니다.",
+            "bridging": "시뮬레이션과 실제 하드웨어를 잇습니다.",
+            "integration": "데이터 수집과 임베디드 펌웨어부터 ROS 2 주행, 운용 대시보드까지 전체 시스템을 연결합니다.",
             "signature": "Famouxsss",
-            "role": "Embedded AI & Robotics Engineer",
-            "aboutMe": "About Me",
-            "scroll": "Scroll to Explore",
-            "shortStory": "My Short Story"
+            "role": "Embedded AI & Robotics Engineering",
+            "aboutMe": "나에 대하여",
+            "scroll": "스크롤하여 살펴보기",
+            "shortStory": "나의 짧은 이야기"
         },
         "coreEngineering": {
-            "label": "Core Engineering",
-            "title": "Proven <span class='text-primary italic font-serif font-light lowercase'>stack.</span> <br /> Measurable <span class='italic font-serif font-light text-foreground'>results.</span>",
-            "p1": "I build perception and control pipelines with C/C++, Python, ROS 2, OpenCV, YOLO, and TensorFlow Lite.",
-            "p2": "I connect embedded hardware to FastAPI, PostGIS, React, and map or dashboard interfaces when a system needs an operational surface.",
-            "p3": "Projects are validated through reproducible simulation, edge-device measurements, version control, and real deployments.",
-            "gpa": "Academic GPA",
-            "projects": "Projects Built",
-            "years": "Years Exp."
+            "label": "핵심 엔지니어링",
+            "title": "검증된 <span class='text-primary italic font-serif font-light lowercase'>기술.</span> <br /> 측정 가능한 <span class='italic font-serif font-light text-foreground'>결과.</span>",
+            "p1": "C/C++, Python, ROS 2, OpenCV, YOLO와 TensorFlow Lite로 인지·제어 파이프라인을 만듭니다.",
+            "p2": "운용 화면이 필요한 시스템에서는 임베디드 하드웨어를 FastAPI, PostGIS, React, 지도와 대시보드에 연결합니다.",
+            "p3": "재현 가능한 시뮬레이션, 엣지 장치 실측, 버전 관리와 실제 배포로 프로젝트를 검증합니다.",
+            "gpa": "학점",
+            "projects": "완성 프로젝트",
+            "years": "경험 연차"
         },
         "emergingResearch": {
-            "label": "Exploration Phase",
+            "label": "탐색 단계",
             "title": "EMERGING RESEARCH <span class='italic font-serif font-light text-primary lowercase'>&</span> EXPANSION",
             "agentic": {
                 "title": "RESILIENT AUTONOMY",
-                "desc": "Developing systems that continue sensing, navigating, and controlling when GPS, networks, or higher-level autonomy become unreliable."
+                "desc": "GPS, 네트워크 또는 상위 자율 계층이 불안정해져도 센싱·주행·제어를 이어 가는 시스템을 개발합니다."
             },
             "web3": {
                 "title": "REAL-TIME EMBEDDED CONTROL",
-                "desc": "Extending the stack with STM32 and FreeRTOS so lower-level sensing and control remain deterministic under operational pressure."
+                "desc": "STM32와 FreeRTOS로 하위 센싱·제어 계층을 확장해 운용 압박 속에서도 결정론적 주기를 보장합니다."
             }
         },
         "profile": {
-            "title": "Connecting Sensors, Intelligence, and Control <br /> Into One Resilient System.",
-            "narrativeLabel": "Core Narrative",
-            "narrative": "At Kwangwoon University, I study Information Convergence and double-major in Intelligent Robotics, with a focus on complete autonomous and embedded systems.",
-            "narrative2": "My work combines sensors, efficient AI inference, robotics middleware, control, simulation, and interfaces to deliver systems that can be measured and trusted.",
+            "title": "센서, 지능과 제어를 연결해 <br /> 하나의 견고한 시스템으로.",
+            "narrativeLabel": "핵심 서사",
+            "narrative": "광운대학교 정보융합학부에서 지능형로봇을 복수전공하며 완결된 자율·임베디드 시스템에 집중하고 있습니다.",
+            "narrative2": "센서, 효율적인 AI 추론, 로보틱스 미들웨어, 제어, 시뮬레이션과 인터페이스를 연결해 측정하고 신뢰할 수 있는 시스템을 만듭니다.",
             "pillars": {
                 "reliable": {
-                    "title": "Robust by Design",
-                    "desc": "Engineered for reliability under scale and operational pressure."
+                    "title": "처음부터 견고하게",
+                    "desc": "규모와 운용 압박 속에서도 신뢰할 수 있도록 설계합니다."
                 },
                 "optimized": {
-                    "title": "Production-Ready",
-                    "desc": "From prototype to deployment with engineering discipline."
+                    "title": "실제 배포를 향해",
+                    "desc": "프로토타입부터 배포까지 엔지니어링 원칙을 지킵니다."
                 },
                 "maintainable": {
-                    "title": "Architected for Evolution",
-                    "desc": "Designed to grow, adapt, and sustain long-term system development."
+                    "title": "성장을 담는 구조",
+                    "desc": "장기 개발 속에서 확장하고 적응할 수 있게 설계합니다."
                 },
                 "evolvable": {
-                    "title": "Data-Driven Intelligence",
-                    "desc": "Decisions powered by models, metrics, and measurable performance."
+                    "title": "데이터로 판단하기",
+                    "desc": "모델, 지표와 측정 가능한 성능으로 결정을 뒷받침합니다."
                 }
             }
         },
@@ -184,222 +184,222 @@
                     "desc": "A real-time edge-AI driving system achieving 30 FPS after INT8 quantization and a 75% model-size reduction."
                 }
             ],
-            "discoverMore": "Discover More"
+            "discoverMore": "더 알아보기"
         }
     },
     "projects": {
-        "title": "Projects",
-        "subtitle": "A showcase of my creative and technical work",
-        "search": "Search projects...",
-        "viewAll": "View All Projects",
-        "viewProject": "View Project",
-        "liveDemo": "Live Demo",
-        "sourceCode": "Source Code",
-        "techStack": "Tech Stack",
-        "tools": "Tools Used",
-        "highlights": "Highlights",
-        "challenges": "Challenges",
+        "title": "프로젝트",
+        "subtitle": "문제를 실제로 동작하는 시스템으로 만든 기록",
+        "search": "프로젝트 검색...",
+        "viewAll": "모든 프로젝트 보기",
+        "viewProject": "프로젝트 보기",
+        "liveDemo": "실행 화면",
+        "sourceCode": "소스 코드",
+        "techStack": "기술 스택",
+        "tools": "사용 도구",
+        "highlights": "핵심 성과",
+        "challenges": "도전 과제",
         "filters": {
-            "all": "All",
-            "ongoing": "Ongoing",
-            "completed": "Completed"
+            "all": "전체",
+            "ongoing": "진행 중",
+            "completed": "완료"
         },
         "sections": {
-            "missionBrief": "Mission Brief",
-            "keyFeatures": "Key Features",
-            "engineeringChronicles": "Engineering Chronicles",
-            "visualGallery": "Visual Gallery",
-            "installation": "Installation Instructions",
-            "projectAccess": "Project Access",
-            "technologies": "Technologies",
-            "contents": "Table of Contents",
-            "moreProjects": "More Projects",
-            "backToProjects": "Back to Projects",
-            "viewMore": "View More",
-            "viewLess": "Show Less",
-            "solution": "Solution",
-            "liveDemo": "Live Demo",
-            "sourceCode": "Source Code"
+            "missionBrief": "프로젝트 개요",
+            "keyFeatures": "핵심 기능",
+            "engineeringChronicles": "엔지니어링 기록",
+            "visualGallery": "시각 자료",
+            "installation": "실행 방법",
+            "projectAccess": "프로젝트 링크",
+            "technologies": "사용 기술",
+            "contents": "목차",
+            "moreProjects": "다른 프로젝트",
+            "backToProjects": "프로젝트로 돌아가기",
+            "viewMore": "더 보기",
+            "viewLess": "접기",
+            "solution": "해결 방법",
+            "liveDemo": "실행 화면",
+            "sourceCode": "소스 코드"
         },
         "status": {
-            "ongoing": "Active Development",
-            "completed": "Completed Project"
+            "ongoing": "개발 진행 중",
+            "completed": "완료 프로젝트"
         },
         "metadata": {
-            "role": "Role",
-            "timeline": "Timeline",
-            "team": "Team",
-            "techStack": "Tech Stack",
-            "roleValue": "Systems Engineer",
-            "teamValue": "Individual",
-            "techStackValue": "{count} Technologies"
+            "role": "담당",
+            "timeline": "기간",
+            "team": "팀",
+            "techStack": "기술 스택",
+            "roleValue": "시스템 엔지니어링",
+            "teamValue": "개인",
+            "techStackValue": "기술 {count}개"
         }
     },
     "experience": {
-        "title": "Experience",
-        "subtitle": "My professional journey and growth",
-        "showDetail": "Show Detail",
-        "hideDetail": "Hide Detail",
-        "tasks": "TASKS",
-        "learned": "WHAT I LEARNED",
-        "impact": "IMPACT",
-        "present": "Present",
-        "responsibilities": "Responsibilities",
-        "skills": "Skills Used",
-        "month": "month",
-        "months": "months",
-        "year": "year",
-        "years": "years",
+        "title": "엔지니어링 여정",
+        "subtitle": "프로젝트가 다음 역량으로 이어진 실제 성장 과정",
+        "showDetail": "자세히 보기",
+        "hideDetail": "접기",
+        "tasks": "주요 작업",
+        "learned": "배운 점",
+        "impact": "결과",
+        "present": "현재",
+        "responsibilities": "담당 내용",
+        "skills": "사용 기술",
+        "month": "개월",
+        "months": "개월",
+        "year": "년",
+        "years": "년",
         "type": {
-            "full-time": "Full-time",
-            "part-time": "Part-time",
-            "internship": "Internship",
-            "freelance": "Freelance",
-            "contract": "Contract",
-            "apprenticeship": "Apprenticeship",
-            "volunteer": "Volunteer"
+            "full-time": "정규직",
+            "part-time": "파트타임",
+            "internship": "인턴십",
+            "freelance": "프리랜스",
+            "contract": "프로젝트",
+            "apprenticeship": "수습",
+            "volunteer": "동아리"
         },
         "filters": {
-            "all": "All",
-            "latest": "Latest",
-            "oldest": "Oldest",
-            "ongoing": "Ongoing"
+            "all": "전체",
+            "latest": "최신순",
+            "oldest": "오래된 순",
+            "ongoing": "진행 중"
         },
         "education": {
-            "title": "Education"
+            "title": "학력"
         }
     },
     "expertise": {
-        "title": "Core Capabilities",
-        "subtitle": "Specialized in cutting-edge technologies that power modern digital experiences",
-        "dragHint": "Drag or scroll to explore"
+        "title": "핵심 역량",
+        "subtitle": "센서부터 제어와 운용 화면까지 이어지는 통합 기술",
+        "dragHint": "드래그하거나 스크롤해 살펴보세요"
     },
     "skills": {
-        "title": "Skills & Tools",
-        "subtitle": "Technologies and tools I work with",
-        "hard": "Hard Skills",
-        "soft": "Soft Skills",
-        "technical": "Technical Proficiency",
-        "tools": "Tools & Software",
-        "pillars": "Core Pillars",
-        "achievements": "Verified Achievements",
+        "title": "기술과 도구",
+        "subtitle": "실제 프로젝트에서 사용하는 기술 스택",
+        "hard": "기술 역량",
+        "soft": "협업 역량",
+        "technical": "기술 숙련도",
+        "tools": "개발 도구",
+        "pillars": "핵심 축",
+        "achievements": "검증된 성과",
         "level": {
-            "beginner": "Beginner",
-            "intermediate": "Intermediate",
-            "advanced": "Advanced",
-            "expert": "Expert"
+            "beginner": "입문",
+            "intermediate": "중급",
+            "advanced": "고급",
+            "expert": "전문"
         }
     },
     "achievements": {
-        "title": "Achievements",
-        "subtitle": "Certifications, awards, and milestones",
-        "search": "Search achievements...",
-        "viewCredential": "View Credential",
+        "title": "성과",
+        "subtitle": "자격, 수상과 주요 이정표",
+        "search": "성과 검색...",
+        "viewCredential": "내용 보기",
         "category": {
-            "all": "All",
-            "certification": "Certification",
-            "award": "Award",
-            "publication": "Publication",
-            "competition": "Competition"
+            "all": "전체",
+            "certification": "자격",
+            "award": "수상",
+            "publication": "발표",
+            "competition": "대회"
         },
         "sort": {
-            "newest": "Newest",
-            "oldest": "Oldest"
+            "newest": "최신순",
+            "oldest": "오래된 순"
         },
         "stats": {
-            "total": "Total Achievements",
-            "awards": "Awards Won",
-            "certifications": "Certifications"
+            "total": "전체 성과",
+            "awards": "수상",
+            "certifications": "자격"
         }
     },
     "contact": {
-        "title": "Get in Touch",
-        "subtitle": "Let's build something amazing together",
+        "title": "연락하기",
+        "subtitle": "함께 실제로 동작하는 시스템을 만들어 봅시다",
         "form": {
-            "name": "Your Name",
-            "email": "Your Email",
-            "subject": "Subject",
-            "message": "Your Message",
-            "messagePlaceholder": "Tell me about your project...",
-            "send": "Send Message",
-            "submit": "SEND MESSAGE",
-            "sending": "SENDING...",
-            "sent": "SENT!",
-            "success": "Message sent successfully!",
-            "error": "Something went wrong. Please try again."
+            "name": "이름",
+            "email": "이메일",
+            "subject": "제목",
+            "message": "메시지",
+            "messagePlaceholder": "프로젝트나 협업 내용을 알려주세요...",
+            "send": "메시지 보내기",
+            "submit": "메시지 보내기",
+            "sending": "보내는 중...",
+            "sent": "전송 완료",
+            "success": "메시지를 보냈습니다.",
+            "error": "문제가 발생했습니다. 다시 시도해 주세요."
         },
         "social": {
-            "title": "Connect on Social Media"
+            "title": "연락 채널"
         },
         "faq": {
-            "title": "Frequently Asked Questions"
+            "title": "자주 묻는 질문"
         },
         "info": {
-            "email": "Email",
-            "phone": "Phone",
-            "location": "Location",
-            "availability": "Open for opportunities"
+            "email": "이메일",
+            "phone": "전화",
+            "location": "위치",
+            "availability": "협업 가능"
         },
         "hero": {
             "title": "LET'S TALK",
-            "subtitle": "Have an idea? Let's build something extraordinary together.",
+            "subtitle": "아이디어가 있다면, 측정 가능하고 실제로 동작하는 결과로 함께 만들어 봅시다.",
             "ticker": {
-                "build": "Let's Build Something Amazing · ",
-                "freelance": "Available for Freelance · "
+                "build": "Let's Build Something · ",
+                "freelance": "Available for Collaboration · "
             }
         },
         "faqData": [
             {
-                "q": "What is your main area of expertise?",
-                "a": "I focus on embedded AI and robotics: sensor-to-control pipelines, ROS 2 navigation, computer vision, edge inference, and real-time lower-level control."
+                "q": "가장 집중하는 기술 분야는 무엇인가요?",
+                "a": "임베디드 AI와 로보틱스를 중심으로 센서-제어 파이프라인, ROS 2 주행, 컴퓨터 비전, 엣지 추론과 실시간 하위 제어를 다룹니다."
             },
             {
-                "q": "Are you available for research or freelance collaborations?",
-                "a": "I am open to internships, research, and technical collaborations related to embedded systems, robotics, edge AI, simulation, and system visualization."
+                "q": "연구나 프로젝트 협업이 가능한가요?",
+                "a": "네. 임베디드 시스템, 로보틱스, 엣지 AI, 시뮬레이션과 시스템 시각화 분야의 인턴십·연구·기술 협업을 기다리고 있습니다."
             },
             {
-                "q": "What is your typical tech stack for production?",
-                "a": "Depending on the system, I use C/C++, Python, ROS 2, OpenCV, YOLO, TensorFlow Lite, FastAPI, PostGIS, React, and TypeScript."
+                "q": "주로 어떤 기술 스택을 사용하나요?",
+                "a": "시스템에 따라 C/C++, Python, ROS 2, OpenCV, YOLO, TensorFlow Lite, FastAPI, PostGIS, React와 TypeScript를 사용합니다."
             },
             {
-                "q": "Do you have experience with enterprise or lab projects?",
-                "a": "Yes. My documented work includes an autonomous UGV, an embedded-AI RC car, cyber-defense simulation, a spatial routing service, and a defense supply-chain early-warning dashboard."
+                "q": "실제 운영이나 연구 프로젝트 경험이 있나요?",
+                "a": "자율주행 UGV, 임베디드 AI RC카, 사이버 방어 시뮬레이션, 공간 경로 서비스, 방산 공급망 조기경보 대시보드와 실제 마을 홈페이지 운영 경험이 있습니다."
             },
             {
-                "q": "How can we start a partnership or project?",
-                "a": "Use the contact form above or email gemini3943@gmail.com with the problem, expected scope, and timeline."
+                "q": "협업은 어떻게 시작하면 되나요?",
+                "a": "위 연락 폼이나 gemini3943@gmail.com으로 해결하려는 문제, 예상 범위와 일정을 보내 주세요."
             }
         ]
     },
     "footer": {
-        "copyright": "All rights reserved.",
-        "madeWith": "Made with",
-        "more": "More",
+        "copyright": "모든 권리 보유.",
+        "madeWith": "만든 사람",
+        "more": "더 보기",
         "marquee": [
-            "Open to Opportunities",
-            "Frontend Development",
-            "Backend Architecture",
-            "UI/UX Design",
-            "Creative Coding",
-            "System Optimization"
+            "협업 기회 환영",
+            "임베디드 제어",
+            "로보틱스 통합",
+            "엣지 AI",
+            "공간 데이터",
+            "시스템 최적화"
         ],
         "cta": {
-            "title": "Let's Work",
-            "titleHighlight": "Together",
-            "subtitle": "Have a project in mind? Let's build something extraordinary that solves real problems."
+            "title": "함께",
+            "titleHighlight": "만들어 봅시다",
+            "subtitle": "해결하고 싶은 문제가 있다면 실제로 동작하는 결과까지 함께 만들겠습니다."
         },
-        "links": "LINKS",
-        "socials": "SOCIALS",
-        "localTime": "LOCAL TIME",
-        "version": "VERSION",
-        "versionEdition": "2026 © Edition"
+        "links": "링크",
+        "socials": "연락 채널",
+        "localTime": "현지 시각",
+        "version": "버전",
+        "versionEdition": "2026 © 에디션"
     },
     "ctaSection": {
         "title": "Let's Build Something",
         "together": "Together",
-        "subtitle": "Open to collaborations in embedded systems, robotics, edge AI, and resilient autonomy. Let’s turn a concrete problem into a measurable working system.",
-        "start": "Hire Me",
-        "work": "View My Journey",
+        "subtitle": "임베디드 시스템, 로보틱스, 엣지 AI와 회복탄력적 자율 시스템의 협업을 기다립니다. 구체적인 문제를 측정 가능한 동작 시스템으로 바꿔 봅시다.",
+        "start": "연락하기",
+        "work": "나의 여정 보기",
         "words": {
             "amazing": "Amazing",
             "innovative": "Innovative",
@@ -430,20 +430,20 @@
         "loadStable": "SYSTEM_LOAD: STABLE"
     },
     "projectHeader": {
-        "title": "Engineering Resilient Autonomy",
-        "subtitle": "A documented collection of embedded, robotics, and data systems—from <span class='font-bold text-foreground'>edge intelligence</span> and real-time control to simulation and operational interfaces."
+        "title": "끊겨도 버티는 자율 시스템",
+        "subtitle": "<span class='font-bold text-foreground'>엣지 지능</span>과 실시간 제어에서 시뮬레이션, 공간 데이터와 운용 인터페이스까지 이어지는 엔지니어링 기록입니다."
     },
     "common": {
-        "loading": "Loading...",
-        "error": "Something went wrong",
-        "notFound": "Page not found",
-        "backHome": "Back to Home",
-        "viewMore": "View More",
-        "readMore": "Read More",
-        "close": "Close",
-        "download": "Download",
-        "share": "Share",
-        "scrollAudit": "Scroll to explore"
+        "loading": "불러오는 중...",
+        "error": "문제가 발생했습니다",
+        "notFound": "페이지를 찾을 수 없습니다",
+        "backHome": "홈으로 돌아가기",
+        "viewMore": "더 보기",
+        "readMore": "계속 읽기",
+        "close": "닫기",
+        "download": "내려받기",
+        "share": "공유",
+        "scrollAudit": "스크롤하여 살펴보기"
     },
     "technical": {
         "github": {
@@ -470,30 +470,30 @@
         }
     },
     "blog": {
-        "title": "Thoughts & Explorations",
-        "subtitle": "Notes on embedded AI, autonomous robotics, simulation, spatial data, and the engineering decisions behind working systems.",
-        "sectionBadge": "The Digital Archive",
-        "search": "Search articles...",
-        "readTime": "min read",
-        "readMore": "Read Post",
-        "back": "Back to Blog",
-        "noResults": "No articles found",
+        "title": "기술 기록과 탐구",
+        "subtitle": "임베디드 AI, 자율로봇, 시뮬레이션과 공간 데이터 시스템을 만들며 내린 엔지니어링 판단을 기록합니다.",
+        "sectionBadge": "기술 아카이브",
+        "search": "기술 기록 검색...",
+        "readTime": "분",
+        "readMore": "기록 읽기",
+        "back": "기술 기록으로 돌아가기",
+        "noResults": "기록을 찾을 수 없습니다",
         "categories": {
-            "applied-ai": "Applied AI",
-            "software-development": "Software Dev",
-            "about-me": "About Me",
-            "more": "More"
+            "applied-ai": "응용 AI",
+            "software-development": "소프트웨어 개발",
+            "about-me": "나에 대하여",
+            "more": "더 보기"
         }
     },
     "gallery": {
-        "title": "Visual Archive",
-        "subtitle": "A curated collection of project highlights, technical documentation, and creative visual explorations.",
+        "title": "시각 아카이브",
+        "subtitle": "프로젝트 현장, 기술 문서와 제작 과정을 선별해 모았습니다.",
         "filter": {
-            "all": "All Media",
-            "image": "Photos",
-            "video": "Videos"
+            "all": "전체",
+            "image": "사진",
+            "video": "영상"
         },
-        "viewMedia": "View Media"
+        "viewMedia": "미디어 보기"
     },
     "chatbot": {
         "title": "AI Assistant",

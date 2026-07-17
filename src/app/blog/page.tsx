@@ -44,7 +44,7 @@ function BlogContent() {
     const springY = useSpring(mouseY, springConfig);
 
     const gridRef = useRef<HTMLDivElement>(null);
-    const categories = ['all', 'applied-ai', 'software-development', 'about-me', 'more'];
+    const categories = ['all', ...Array.from(new Set(portfolioData.blogs.map((post) => post.category)))];
 
     const filteredPosts = portfolioData.blogs
         .filter((post) => {
@@ -148,9 +148,9 @@ function BlogContent() {
                             className="text-4xl md:text-6xl lg:text-[5.5rem] font-black text-foreground leading-tight tracking-[-0.04em] uppercase whitespace-nowrap cursor-pointer group"
                         >
                             <span className="relative inline-block">
-                                <span>FEATURE &</span>{' '}
+                                <span>기술 기록 &</span>{' '}
                                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-foreground via-foreground to-foreground/20">
-                                    DOCS
+                                    문서
                                 </span>
                                 {/* Animated underline on hover */}
                                 <span className="absolute -bottom-1 left-0 w-full h-[4px] bg-foreground scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left rounded-full" />
@@ -163,7 +163,7 @@ function BlogContent() {
                             transition={{ duration: 0.8, delay: 0.2 }}
                             className="mt-6 text-[11px] md:text-sm font-medium text-muted-foreground/80 max-w-3xl mx-auto leading-relaxed tracking-wide"
                         >
-                            A dedicated space for documenting technical blueprints, architectural patterns, and engineering reflections. This archive serves as a living knowledge base where innovation meets practical execution.
+                            설계 구조와 구현 과정, 실험 결과와 엔지니어링 판단을 기록합니다. 아이디어가 실제 시스템으로 완성되는 과정을 축적하는 살아 있는 기술 아카이브입니다.
                         </motion.p>
                     </div>
                 </header>
@@ -214,7 +214,7 @@ function BlogContent() {
                                         )}
                                     >
                                         <span className="relative">
-                                            {cat === 'all' ? 'All Publications' : cat}
+                                            {cat === 'all' ? '전체 기술 기록' : cat}
 
                                             {/* Animated Underline Indicator */}
                                             {selectedCategory === cat && (
@@ -282,7 +282,7 @@ function BlogContent() {
                                                 exit={{ opacity: 0, y: 5, x: '-50%' }}
                                                 className="absolute -top-10 left-1/2 -translate-x-1/2 px-3 py-1 bg-foreground text-background text-[10px] font-bold tracking-widest rounded shadow-xl whitespace-nowrap pointer-events-none z-50 uppercase"
                                             >
-                                                {sortBy}
+                                                {sortBy === 'latest' ? '최신순' : '오래된 순'}
                                                 <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-foreground rotate-45" />
                                             </motion.div>
                                         )}
@@ -310,7 +310,7 @@ function BlogContent() {
                             <div className="relative flex-1 md:w-80 group">
                                 <input
                                     type="text"
-                                    placeholder="SEARCH ARCHIVE"
+                                    placeholder="기술 기록 검색"
                                     value={searchQuery}
                                     onChange={(e) => setSearchQuery(e.target.value)}
                                     className="w-full bg-transparent border-b border-foreground/10 focus:border-primary/60 outline-none py-3 text-[14px] font-bold tracking-[0.1em] text-foreground transition-all placeholder:text-muted-foreground/20 uppercase"

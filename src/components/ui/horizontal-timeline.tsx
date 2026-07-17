@@ -115,7 +115,7 @@ export const HorizontalTimeline = ({ data }: { data: TimelineEntry[] }) => {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.2, duration: 0.8 }}
           >
-            A timeline of documented robotics, embedded-AI, simulation, and data-system work.
+            임베디드 제어에서 운영형 서비스, 엣지 AI, 공간 데이터와 자율로봇 통합으로 이어진 실제 프로젝트 기록입니다.
           </motion.p>
         </motion.div>
       </div>

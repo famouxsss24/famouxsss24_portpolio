@@ -29,15 +29,17 @@ import { CertificateShowcase } from "@/components/ui/certificate-marquee";
 import { GitHubShowcase } from "@/components/ui/github-showcase";
 import { ShowcaseStack } from "@/components/ui/showcase-stack";
 
+const formatJourneyMonth = (date: string) => date.slice(0, 7).replace('-', '.');
+
 const showcaseMembers = [
-    ...portfolioData.experiences.slice(0, 5).map(exp => ({
+    ...portfolioData.experiences.slice(0, 7).map(exp => ({
         id: exp.id,
         name: exp.company,
         role: exp.position,
         description: exp.description,
         period: exp.isOngoing
-            ? `${exp.startDate.slice(0, 7)} — Present`
-            : `${exp.startDate.slice(0, 7)} — ${exp.endDate?.slice(0, 7) || exp.startDate.slice(0, 7)}`,
+            ? `${formatJourneyMonth(exp.startDate)} — 현재`
+            : `${formatJourneyMonth(exp.startDate)} — ${formatJourneyMonth(exp.endDate || exp.startDate)}`,
         image: exp.galleryImages?.[0] || portfolioData.personal.avatar,
         social: exp.externalLink
             ? { website: Array.isArray(exp.externalLink) ? exp.externalLink[0] : exp.externalLink }
@@ -46,21 +48,21 @@ const showcaseMembers = [
     // 6. View more
     {
         id: 'view-more',
-        name: 'View more',
-        role: 'Explore all experiences',
-        image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1964&auto=format&fit=crop',
+        name: '전체 여정 보기',
+        role: '프로젝트 과정 더 보기',
+        image: '/gallery/famouxsss/30-d4d-workstation.webp',
         social: { website: '/experience' }
     }
 ];
 
 const GALLERY_IMAGES = [
-    "/about/famouxsss.webp",
-    "/project/famouxsss/rolab.webp",
-    "/project/famouxsss/gneulro.webp",
-    "/project/famouxsss/dah.webp",
-    "/project/famouxsss/d4d.webp",
-    "/project/famouxsss/rc-car.webp",
-    "/project/famouxsss/hanbami.webp",
+    "/gallery/famouxsss/14-rc-award-portrait.webp",
+    "/gallery/famouxsss/11-robot-lab.webp",
+    "/gallery/famouxsss/31-pdph-code.webp",
+    "/gallery/famouxsss/36-dah-workbench.webp",
+    "/gallery/famouxsss/32-d4d-talk.webp",
+    "/gallery/famouxsss/17-turret-build-collage.webp",
+    "/gallery/famouxsss/26-rc-test-session.webp",
 ];
 
 const AboutLeadInImageStack = () => {
@@ -208,7 +210,7 @@ const AboutLeadIn = () => {
                         {/* Right columns */}
                         <div className="md:col-span-7 flex flex-col sm:flex-row gap-8 text-[13px]">
                             <div className="flex-1 space-y-3">
-                                <span className="text-zinc-800 dark:text-zinc-200 font-bold uppercase tracking-widest block border-b border-zinc-100 dark:border-zinc-900 pb-3">Scope & Platform</span>
+                                <span className="text-zinc-800 dark:text-zinc-200 font-bold tracking-widest block border-b border-zinc-100 dark:border-zinc-900 pb-3">범위와 플랫폼</span>
                                 <p className="text-zinc-500 leading-relaxed">
                                     {t('leadIn.scope')}
                                 </p>
@@ -217,7 +219,7 @@ const AboutLeadIn = () => {
                                 </p>
                             </div>
                             <div className="flex-1 space-y-3 flex flex-col">
-                                <span className="text-zinc-800 dark:text-zinc-200 font-bold uppercase tracking-widest block border-b border-zinc-100 dark:border-zinc-900 pb-3">Integration</span>
+                                <span className="text-zinc-800 dark:text-zinc-200 font-bold tracking-widest block border-b border-zinc-100 dark:border-zinc-900 pb-3">시스템 통합</span>
                                 <p className="text-zinc-500 leading-relaxed">
                                     {t('leadIn.integration')}
                                 </p>
@@ -584,7 +586,7 @@ export default function AboutSection() {
                             </div>
                             <div className="w-full pb-0">
                                 <HorizontalTimeline data={showcaseMembers.map((member) => ({
-                                    title: member.id === 'view-more' ? 'Explore all experiences' : (member.role || member.name),
+                                    title: member.id === 'view-more' ? '프로젝트 과정 더 보기' : (member.role || member.name),
                                     isEnd: member.id === 'view-more',
                                     period: 'period' in member ? member.period : undefined,
                                     content: member.id === 'view-more' ? (
@@ -597,7 +599,7 @@ export default function AboutSection() {
                                                     <ArrowUpRight className="w-8 h-8 text-neutral-600 dark:text-neutral-400 transition-all duration-500 group-hover:text-primary-foreground group-hover:rotate-45 group-hover:scale-110" />
                                                 </div>
                                                 <span className="text-lg md:text-xl font-bold text-neutral-900 dark:text-white opacity-0 -translate-x-4 transition-all duration-500 group-hover:opacity-100 group-hover:translate-x-0 whitespace-nowrap drop-shadow-sm">
-                                                    View more
+                                                    전체 보기
                                                 </span>
                                             </div>
                                         </Link>
@@ -620,13 +622,19 @@ export default function AboutSection() {
                                             <div className="w-full mt-4 rounded-xl border border-neutral-200 dark:border-neutral-800 overflow-hidden relative group/card h-32">
                                                 <img
                                                     src={member.image}
+                                                    alt=""
+                                                    aria-hidden="true"
+                                                    className="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-30"
+                                                />
+                                                <img
+                                                    src={member.image}
                                                     alt={member.name}
-                                                    className="w-full h-full object-cover opacity-90 group-hover/card:opacity-100 transition-opacity duration-500 group-hover/card:scale-105"
+                                                    className="relative z-10 w-full h-full object-contain opacity-95 group-hover/card:opacity-100 transition-opacity duration-500"
                                                 />
                                                 {member.social?.website && (
                                                     <div className="absolute inset-0 bg-black/50 opacity-0 group-hover/card:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
                                                         <Link href={member.social.website} target="_blank" className="px-5 py-2.5 bg-white text-black text-xs font-bold rounded-full hover:scale-105 transition-transform">
-                                                            View Details
+                                                            자세히 보기
                                                         </Link>
                                                     </div>
                                                 )}

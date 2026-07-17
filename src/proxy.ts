@@ -8,7 +8,7 @@ export function proxy(request: NextRequest) {
     const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(userAgent);
 
     if (isMobile) {
-        return NextResponse.redirect(new URL('/mobile/en/index.html', request.url));
+        return NextResponse.redirect(new URL('/mobile/ko/index.html', request.url));
     }
 
     return NextResponse.next();

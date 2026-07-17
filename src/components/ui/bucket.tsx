@@ -9,19 +9,19 @@ const INITIAL_CHIPS = [
   {
     id: 1,
     title: "Embedded AI",
-    description: "Optimize inference at the edge",
+    description: "제한된 장치에서 추론을 최적화합니다",
     icon: BrainCircuit,
   },
   {
     id: 2,
     title: "Robotics Systems",
-    description: "Connect sensing, navigation, and control",
+    description: "감지, 주행과 제어를 연결합니다",
     icon: Database,
   },
   {
     id: 3,
     title: "System Integration",
-    description: "Make the whole pipeline observable",
+    description: "전체 파이프라인을 관찰 가능하게 만듭니다",
     icon: Code2,
   },
 ];

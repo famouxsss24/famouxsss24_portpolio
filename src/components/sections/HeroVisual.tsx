@@ -130,7 +130,7 @@ export function HeroVisual({ isExiting = false }: { isExiting?: boolean }) {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="text-[10px] md:text-xs text-muted-foreground text-start md:text-right leading-relaxed max-w-[200px] md:max-w-[220px] font-medium uppercase tracking-[0.2em]"
             >
-              Hi, I&apos;m {personal.name}. I connect sensing, intelligence and control.
+              안녕하세요. 유명현입니다.<br />감지·지능·제어를 연결합니다.
             </motion.p>
             <div className="relative">
               <div ref={githubRef} className="absolute -top-4 right-0 md:right-2 text-primary/60 hover:text-primary z-20 opacity-0">
@@ -221,7 +221,7 @@ export function HeroVisual({ isExiting = false }: { isExiting?: boolean }) {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="text-[10px] md:text-xs text-muted-foreground pt-4 md:pt-8 leading-relaxed max-w-[250px] md:max-w-[200px] font-medium uppercase tracking-widest"
             >
-              Building resilient systems for GPS-denied and disconnected environments.
+              GPS와 통신이 끊긴 환경에서도<br className="hidden md:block" /> 임무를 이어 가는 시스템을 만듭니다.
             </motion.p>
           </div>
         </div>
@@ -231,7 +231,7 @@ export function HeroVisual({ isExiting = false }: { isExiting?: boolean }) {
           <div className="flex items-center gap-6">
             <Separator className="flex-1 h-[1px] bg-foreground/10 hidden md:block" />
             <div className="text-[10px] md:text-xs whitespace-nowrap font-bold tracking-[0.3em] text-muted-foreground uppercase">
-              SEOUL, KR — 2026
+              서울, 대한민국 — 2026
             </div>
             <Link
               href="/experience"
@@ -283,8 +283,8 @@ export function HeroVisual({ isExiting = false }: { isExiting?: boolean }) {
             >
               <ProfileCard
                 name={personal.name}
-                title="Embedded AI & Robotics Engineer"
-                description={`${personal.name} integrates embedded control, computer vision, autonomous navigation and operator-facing software into resilient systems that keep working in disconnected environments.`}
+                title="Embedded AI & Robotics Engineering"
+                description="임베디드 제어, 컴퓨터 비전, 자율주행과 운용 소프트웨어를 연결해 단절된 환경에서도 버티는 시스템을 만듭니다."
                 imageUrl={personal.avatar}
                 githubUrl={personal.socialLinks.find(s => s.platform === 'GitHub')?.url}
                 linkedinUrl={personal.socialLinks.find(s => s.platform === 'LinkedIn')?.url}

@@ -3,7 +3,7 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
 import { useTranslations } from 'next-intl';
-import { Send, CheckCircle, AlertCircle, Loader2, Disc, Music, ArrowUpRight, Sparkles, HelpCircle, MessageSquare, ExternalLink, Github, Linkedin, Twitter, Instagram, ChevronDown } from 'lucide-react';
+import { Send, CheckCircle, AlertCircle, Loader2, Disc, Music, ArrowUpRight, Sparkles, HelpCircle, MessageSquare, ExternalLink, Github, Linkedin, Twitter, Instagram, ChevronDown, Mail } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { portfolioData } from '@/data/portfolio';
 import dynamic from 'next/dynamic';
@@ -56,7 +56,8 @@ const socialIconsMap: Record<string, React.ElementType> = {
     twitter: Twitter,
     instagram: Instagram,
     discord: Disc,
-    spotify: Music
+    spotify: Music,
+    email: Mail,
 };
 
 function SocialCard({ item }: { item: any }) {
@@ -84,7 +85,7 @@ function SocialCard({ item }: { item: any }) {
 
             <div className="relative z-10 flex items-center justify-between mt-auto pt-4 border-t border-border">
                 <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground/60 group-hover:text-foreground/70 transition-colors">
-                    Connect
+                    연결하기
                 </span>
                 <ExternalLink className="w-3 h-3 text-muted-foreground group-hover:text-primary opacity-50 group-hover:opacity-100 transition-all -translate-x-2 group-hover:translate-x-0" />
             </div>
@@ -238,7 +239,7 @@ function FAQSection() {
         <div className="w-full max-w-6xl mx-auto py-20 px-4 md:px-8">
             <div className="flex flex-col items-center mb-16 relative z-10 text-center">
 
-                <h2 className="text-4xl md:text-6xl font-black tracking-tighter mb-4">Frequently Asked Questions</h2>
+                <h2 className="text-4xl md:text-6xl font-black tracking-tighter mb-4">자주 묻는 질문</h2>
                 <div className="h-1 w-20 bg-primary/20 rounded-full" />
             </div>
 
@@ -288,12 +289,13 @@ function FAQSection() {
 }
 
 const socialDescriptions: Record<string, string> = {
-    GitHub: "Open Source",
-    LinkedIn: "Professional",
-    Twitter: "Thoughts",
-    Instagram: "Lifestyle",
-    Discord: "Community",
-    Spotify: "Music"
+    GitHub: "소스 코드와 프로젝트",
+    Email: "협업 및 문의",
+    LinkedIn: "전문 네트워크",
+    Twitter: "생각과 기록",
+    Instagram: "일상",
+    Discord: "커뮤니티",
+    Spotify: "음악"
 };
 
 import { usePerformance } from '@/hooks/usePerformance';
@@ -306,15 +308,16 @@ export default function ContactPage() {
         const link = portfolioData.personal.socialLinks.find(l => l.platform.toLowerCase() === platform);
         return {
             name: (link?.platform || platform).charAt(0).toUpperCase() + (link?.platform || platform).slice(1),
-            username: link?.username || '@user',
-            body: socialDescriptions[link?.platform || platform] || "Connect",
+            username: link?.username || '',
+            body: socialDescriptions[link?.platform || platform] || "연락하기",
             image: socialIconsMap[platform.toLowerCase()] || ArrowUpRight,
             url: link?.url || '#'
         };
     };
 
-    const row1Real = ['linkedin', 'github', 'instagram'].map(getSocialItem);
-    const row2Real = ['twitter', 'discord', 'spotify'].map(getSocialItem);
+    const realPlatforms = portfolioData.personal.socialLinks.map((link) => link.platform.toLowerCase());
+    const row1Real = realPlatforms.map(getSocialItem);
+    const row2Real = [...realPlatforms].reverse().map(getSocialItem);
 
     const containerRef = useRef<HTMLDivElement>(null);
     const { scrollYProgress } = useScroll({
@@ -380,14 +383,14 @@ export default function ContactPage() {
                             <DeferredMount fallback={<div className="w-full h-full flex items-center justify-center opacity-50"><Loader2 className="w-8 h-8 animate-spin" /></div>}>
                                 <div className="w-full h-full pointer-events-auto overflow-visible">
                                     {!isLowPowerMode ? (
-                                        <ErrorBoundary fallback={<div className="w-full h-full flex items-center justify-center opacity-50">Interactive Card Unavailable</div>}>
+                                        <ErrorBoundary fallback={<div className="w-full h-full flex items-center justify-center opacity-50">인터랙티브 카드 준비 중</div>}>
                                             <Lanyard position={[0, 0, 15]} gravity={[0, -40, 0]} isLowPowerMode={isLowPowerMode} />
                                         </ErrorBoundary>
                                     ) : (
                                         <div className="w-full h-full flex items-center justify-center p-8">
                                             <div className="relative w-full max-w-sm aspect-[3/4] rounded-3xl overflow-hidden border border-white/10 bg-primary/5">
                                                 <div className="absolute inset-0 flex items-center justify-center text-muted-foreground/20 italic font-serif">
-                                                    Archive ID // Static
+                                                    포트폴리오 카드 // 정적 모드
                                                 </div>
                                             </div>
                                         </div>

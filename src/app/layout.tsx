@@ -32,10 +32,10 @@ const signature = Alex_Brush({
 
 export const metadata: Metadata = {
     title: {
-        default: 'Famouxsss | Embedded AI & Robotics Engineer',
+        default: 'Famouxsss | Embedded AI & Robotics Engineering',
         template: '%s | Portfolio',
     },
-    description: 'Yoo Myeonghyun builds resilient embedded AI and robotics systems for GPS-denied environments.',
+    description: '유명현은 GPS와 통신이 끊긴 환경에서도 버티는 임베디드 AI·로보틱스 시스템을 만듭니다.',
     keywords: ['embedded AI', 'robotics', 'ROS 2', 'computer vision', 'STM32', 'portfolio'],
     authors: [{ name: 'Yoo Myeonghyun' }],
     creator: 'Yoo Myeonghyun',
@@ -44,14 +44,14 @@ export const metadata: Metadata = {
         type: 'website',
         locale: 'en_US',
         url: 'https://github.com/famouxsss24',
-        title: 'Famouxsss | Embedded AI & Robotics Engineer',
-        description: 'Resilient embedded systems, autonomous robotics and edge AI.',
+        title: 'Famouxsss | Embedded AI & Robotics Engineering',
+        description: '임베디드 시스템, 자율로봇과 엣지 AI 엔지니어링 포트폴리오.',
         siteName: 'Famouxsss Portfolio',
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Famouxsss | Embedded AI & Robotics Engineer',
-        description: 'Resilient embedded systems, autonomous robotics and edge AI.',
+        title: 'Famouxsss | Embedded AI & Robotics Engineering',
+        description: '임베디드 시스템, 자율로봇과 엣지 AI 엔지니어링 포트폴리오.',
     },
     robots: {
         index: true,
@@ -100,7 +100,7 @@ export default async function RootLayout({
             <head>
                 <script
                     dangerouslySetInnerHTML={{
-                        __html: "if(window.innerWidth<1024&&!window.location.pathname.startsWith('/mobile/')){history.scrollRestoration='manual';window.scrollTo(0,0);window.location.replace('/mobile/en/index.html')}",
+                        __html: "if(window.innerWidth<1024&&!window.location.pathname.startsWith('/mobile/')){history.scrollRestoration='manual';window.scrollTo(0,0);window.location.replace('/mobile/ko/index.html')}",
                     }}
                 />
             </head>
