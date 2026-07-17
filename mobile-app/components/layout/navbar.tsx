@@ -183,7 +183,7 @@ export default function Navbar() {
           <button
             onClick={() => setIsMobileMenuOpen(prev => !prev)}
             className="relative z-110 p-2 text-foreground focus:outline-none"
-            aria-label="Toggle Menu"
+            aria-label="메뉴 열기"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>

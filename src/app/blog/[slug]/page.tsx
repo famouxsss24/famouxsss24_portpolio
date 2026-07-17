@@ -10,6 +10,13 @@ import { Clock, Copy, Github, Link as LinkIcon, ArrowLeft, Check } from 'lucide-
 import { notFound, useRouter } from 'next/navigation';
 import { cn } from '@/lib/utils';
 
+const formatKoreanDate = (value: string) =>
+    new Date(value).toLocaleDateString('ko-KR', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+    });
+
 export default function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
     const { slug } = use(params);
     const t = useTranslations('blog');
@@ -63,7 +70,7 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
                         <div className="flex items-center gap-2 text-sm text-muted-foreground font-medium hover:text-primary transition-colors">
                             <button onClick={handleBack} className="flex items-center gap-2 focus:outline-none">
                                 <ArrowLeft className="w-4 h-4" />
-                                <span>Back</span>
+                                <span>기술 기록으로 돌아가기</span>
                             </button>
                         </div>
                     </div>
@@ -90,10 +97,19 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
                 >
                     <Image
                         src={post.image}
+                        alt=""
+                        aria-hidden="true"
+                        fill
+                        sizes="100vw"
+                        className="object-cover scale-110 blur-3xl opacity-50"
+                        priority
+                    />
+                    <Image
+                        src={post.image}
                         alt={post.title}
                         fill
                         sizes="100vw"
-                        className="object-cover"
+                        className="object-contain"
                         priority
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
@@ -105,14 +121,14 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
                 <div className="flex flex-col md:flex-row items-center justify-between border-y border-border/40 py-6 gap-6">
                     <div className="flex items-center gap-12 w-full md:w-auto justify-between md:justify-start">
                         <div className="flex flex-col gap-1">
-                            <span className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold">Written by</span>
+                            <span className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold">작성자</span>
                             <div className="flex items-center gap-2">
                                 <span className="font-bold text-foreground">{post.author.name}</span>
                             </div>
                         </div>
                         <div className="flex flex-col gap-1">
-                            <span className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold">Published on</span>
-                            <span className="font-bold text-foreground">{post.date}</span>
+                            <span className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold">발행일</span>
+                            <span className="font-bold text-foreground">{formatKoreanDate(post.date)}</span>
                         </div>
                     </div>
 
@@ -128,11 +144,11 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
                         >
                             {copied ? (
                                 <>
-                                    <Check className="w-4 h-4" /> <span>Copied!</span>
+                                    <Check className="w-4 h-4" /> <span>복사 완료</span>
                                 </>
                             ) : (
                                 <>
-                                    <Copy className="w-4 h-4" /> <span className="hidden sm:inline">Copy link</span>
+                                    <Copy className="w-4 h-4" /> <span className="hidden sm:inline">링크 복사</span>
                                 </>
                             )}
                         </button>
@@ -1106,21 +1122,22 @@ model.save_pretrained_gguf("model_name", tokenizer, quantization_method = "q4_k_
             {/* Latest From Blog Section */}
             <div className="container max-w-7xl mx-auto px-6 mt-16 border-t border-border/40 pt-16">
                 <div className="flex items-center justify-between mb-12">
-                    <h3 className="text-2xl font-black tracking-tight">From the blog</h3>
+                    <h3 className="text-2xl font-black tracking-tight">다른 기술 기록</h3>
                     <Link href="/blog" className="px-6 py-2 rounded-lg bg-secondary/10 border border-border/40 text-sm font-bold hover:bg-secondary/20 transition-all">
-                        View all posts
+                        전체 기록 보기
                     </Link>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {portfolioData.blogs.filter(b => b.slug !== slug).slice(0, 2).map((b) => (
-                        <div key={b.slug} className="group">
+                        <Link key={b.slug} href={`/blog/${b.slug}`} className="group block">
                             <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden mb-6 bg-secondary/5 border border-border/40">
-                                <Image src={b.image} alt={b.title} fill sizes="(max-width: 768px) 100vw, 300px" loading="lazy" className="object-cover group-hover:scale-105 transition-transform duration-700" />
+                                <Image src={b.image} alt="" aria-hidden="true" fill sizes="(max-width: 768px) 100vw, 300px" loading="lazy" className="object-cover scale-110 blur-2xl opacity-45" />
+                                <Image src={b.image} alt={b.title} fill sizes="(max-width: 768px) 100vw, 300px" loading="lazy" className="object-contain group-hover:scale-[1.025] transition-transform duration-700" />
                                 <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors" />
                                 <div className="absolute bottom-4 left-4">
                                     <span className="px-3 py-1 bg-black/50 backdrop-blur-md border border-white/10 rounded-full text-[10px] font-bold text-white uppercase tracking-wider">
-                                        {b.category}
+                                        {t(`categories.${b.category}`)}
                                     </span>
                                 </div>
                             </div>
@@ -1132,9 +1149,9 @@ model.save_pretrained_gguf("model_name", tokenizer, quantization_method = "q4_k_
                                 <div className="w-6 h-6 rounded-full bg-secondary/20 relative overflow-hidden">
                                     <Image src={b.author.avatar} alt={b.author.name} loading="lazy" fill sizes="32px" className="object-cover" />
                                 </div>
-                                {b.author.name} · {b.date}
+                                {b.author.name} · {formatKoreanDate(b.date)}
                             </div>
-                        </div>
+                        </Link>
                     ))}
                 </div>
             </div>

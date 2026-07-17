@@ -167,7 +167,7 @@ export function HangingProfile() {
         }}
       >
         <div className="relative w-20 h-20 rounded-full overflow-hidden border border-foreground/20 mb-3 bg-foreground/5 flex items-center justify-center pointer-events-none group-hover:border-foreground/40 transition-colors duration-300">
-          <Image src="/about/famouxsss.webp" alt="Yoo Myeonghyun" fill sizes="80px" className="object-cover" />
+          <Image src="/about/famouxsss.webp" alt="유명현" fill sizes="80px" className="object-cover" />
         </div>
         <div className="flex flex-col items-center gap-1 pointer-events-none">
           <span className="text-xs font-bold tracking-[0.2em] text-foreground/80">

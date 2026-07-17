@@ -195,16 +195,17 @@ export function Navbar() {
 
                         {/* Controls */}
                         <div className="flex items-center gap-2 md:gap-3">
-                            <motion.button
+                            <motion.a
                                 whileHover={{ scale: 1.05 }}
                                 whileTap={{ scale: 0.95 }}
+                                href="https://github.com/famouxsss24"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="p-2 md:p-2.5 rounded-full bg-muted/80 hover:bg-muted transition-colors"
                                 aria-label="GitHub 프로필 열기"
                             >
-                                <Link href="https://github.com/famouxsss24" target="_blank" rel="noopener noreferrer">
-                                    <Focus className="w-4 h-4" />
-                                </Link>
-                            </motion.button>
+                                <Focus className="w-4 h-4" />
+                            </motion.a>
 
                             {mounted && (
                                 <AnimatedThemeToggler />
