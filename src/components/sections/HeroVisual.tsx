@@ -241,7 +241,7 @@ export function HeroVisual({ isExiting = false }: { isExiting?: boolean }) {
                 className="relative flex items-center bg-zinc-100 dark:bg-white h-12 w-12 group-hover:w-44 rounded-full transition-all duration-500 ease-[0.23,1,0.32,1] overflow-hidden shadow-xl"
               >
                 <span className="whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 group-hover:delay-150 text-[10px] font-black uppercase tracking-widest text-zinc-900 dark:text-black pl-6 pr-12">
-                  View Journey
+                  여정 보기
                 </span>
                 <div className="absolute right-0 flex items-center justify-center size-12 text-zinc-900 dark:text-black group-hover:rotate-45 transition-transform duration-500">
                   <ArrowDownRight className="w-5 h-5" />
@@ -265,7 +265,7 @@ export function HeroVisual({ isExiting = false }: { isExiting?: boolean }) {
             className="bg-white text-black py-10 px-4 text-[10px] font-black uppercase tracking-[0.5em] shadow-2xl rounded-r-3xl border-r border-y border-zinc-200 cursor-pointer"
           >
             <span className="rotate-0 [writing-mode:vertical-rl]">
-              AVAILABLE FOR OPPORTUNITY
+              새로운 기회를 기다립니다
             </span>
           </motion.div>
         </div>
@@ -283,7 +283,7 @@ export function HeroVisual({ isExiting = false }: { isExiting?: boolean }) {
             >
               <ProfileCard
                 name={personal.name}
-                title="Embedded AI & Robotics Engineering"
+                title="임베디드 AI · 로보틱스 엔지니어링"
                 description="임베디드 제어, 컴퓨터 비전, 자율주행과 운용 소프트웨어를 연결해 단절된 환경에서도 버티는 시스템을 만듭니다."
                 imageUrl={personal.avatar}
                 githubUrl={personal.socialLinks.find(s => s.platform === 'GitHub')?.url}

@@ -53,8 +53,14 @@ export function ZoomParallax({ images, children }: ZoomParallaxProps) {
 									<div className="relative h-full w-full flex flex-col items-center justify-center overflow-hidden group">
 										<img
 											src={src || '/placeholder.svg'}
-											alt={alt || `Parallax image ${index + 1}`}
-											className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+											alt=""
+											aria-hidden="true"
+											className="absolute inset-0 h-full w-full object-cover scale-110 blur-2xl opacity-55 transition-transform duration-700 group-hover:scale-125"
+										/>
+										<img
+											src={src || '/placeholder.svg'}
+											alt={alt || `갤러리 이미지 ${index + 1}`}
+											className="absolute inset-0 h-full w-full object-contain"
 										/>
 										<div className="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition-colors duration-500 pointer-events-none" />
 										
@@ -63,11 +69,19 @@ export function ZoomParallax({ images, children }: ZoomParallaxProps) {
 										</div>
 									</div>
 								) : (
-									<img
-										src={src || '/placeholder.svg'}
-										alt={alt || `Parallax image ${index + 1}`}
-										className="h-full w-full object-cover"
-									/>
+									<>
+										<img
+											src={src || '/placeholder.svg'}
+											alt=""
+											aria-hidden="true"
+											className="absolute inset-0 h-full w-full object-cover scale-110 blur-2xl opacity-40"
+										/>
+										<img
+											src={src || '/placeholder.svg'}
+											alt={alt || `갤러리 이미지 ${index + 1}`}
+											className="relative h-full w-full object-contain"
+										/>
+									</>
 								)}
 							</div>
 						</motion.div>

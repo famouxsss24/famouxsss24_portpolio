@@ -205,7 +205,7 @@ export const portfolioData: PortfolioData = {
     experiences: [
         {
             id: 'journey-turret',
-            company: 'Arduino Air-Defense Turret',
+            company: '아두이노 대공방어 터렛',
             position: 'Embedded Control Engineering',
             description: '비전 인식, 시리얼 통신, 팬틸트 제어와 3D 프린팅 기구를 연결하며 센서에서 구동부까지 이어지는 첫 통합 시스템을 완성했습니다.',
             responsibilities: ['5색 풍선 탐지·추적', '팬틸트 및 플라이휠 제어', 'SolidWorks 기구 설계'],
@@ -230,7 +230,7 @@ export const portfolioData: PortfolioData = {
         },
         {
             id: 'journey-rc',
-            company: 'Raspberry Pi 5 Autonomous RC Car',
+            company: 'Raspberry Pi 5 자율주행 RC카',
             position: 'Embedded AI Engineering',
             description: 'YOLOv11n을 TFLite INT8로 최적화하고 카메라 입력과 주행 제어를 연결해 제한된 엣지 장치에서 실시간 자율주행을 구현했습니다.',
             skills: ['YOLOv11', 'TFLite', 'OpenCV', 'Raspberry Pi'],
@@ -243,7 +243,7 @@ export const portfolioData: PortfolioData = {
         },
         {
             id: 'journey-d4d',
-            company: 'D4D — Defense EWS',
+            company: 'D4D — 국방 공급망 조기경보',
             position: 'Risk Visualization Engineering',
             description: '방산 공급망의 6개 위험 축과 37개 지표를 레이더·그래프·지도 기반 대시보드로 구조화해 의사결정 화면으로 구현했습니다.',
             skills: ['React', 'TypeScript', 'Data Visualization'],
@@ -256,7 +256,7 @@ export const portfolioData: PortfolioData = {
         },
         {
             id: 'journey-dah',
-            company: 'DAH — Team Flawless',
+            company: 'DAH — 팀 플로리스',
             position: 'AI Simulation Engineering',
             description: 'Red/Blue AI 대결 구조와 관측 무결성 방어 로직, 고정 seed 기반의 재현 가능한 전투 리플레이를 구현했습니다.',
             skills: ['Python', 'Simulation', 'Zero Trust'],
@@ -269,7 +269,7 @@ export const portfolioData: PortfolioData = {
         },
         {
             id: 'journey-pdph',
-            company: 'PDPH — Gneulro',
+            company: 'PDPH — 그늘로',
             position: 'Spatial Data & Backend Engineering',
             description: '건물 그림자 계산 결과를 50m 공간 격자, PostGIS, FastAPI와 지도 UI로 연결해 그늘 경로 서비스의 전체 데이터 흐름을 구축하고 있습니다.',
             skills: ['Python', 'FastAPI', 'PostGIS', 'Leaflet'],
@@ -281,7 +281,7 @@ export const portfolioData: PortfolioData = {
         },
         {
             id: 'journey-rolab',
-            company: 'ROLAB ROS 2 Autonomous UGV',
+            company: 'ROLAB ROS 2 자율주행 UGV',
             position: 'Robotics Systems Engineering',
             description: 'ROS 2, SLAM, Nav2, 센서와 하위 제어를 통합해 GPS·통신 두절 환경에서도 임무를 이어 가는 자율주행 UGV를 개발하고 있습니다.',
             responsibilities: ['TurtleBot3 센서·제어 통합', 'Isaac Sim 검증', 'ROS 2 주행 파이프라인'],

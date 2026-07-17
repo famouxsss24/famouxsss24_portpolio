@@ -37,34 +37,34 @@ export default function Testimonial1() {
     {
       value: 2,
       decimals: 0,
-      suffix: " Majors",
-      label: "Academic Focus",
+      suffix: "개 전공",
+      label: "전공 분야",
       href: "/experience",
-      cta: "View Education",
+      cta: "학력 보기",
     },
     {
       value: 8,
       decimals: 0,
       suffix: "",
-      label: "Documented Projects",
+      label: "기록한 프로젝트",
       href: "/projects",
-      cta: "View Projects",
+      cta: "프로젝트 보기",
     },
     {
       value: 1,
       decimals: 0,
-      suffix: " Award",
-      label: "Excellence Award",
+      suffix: "회 수상",
+      label: "우수상",
       href: "/achievements",
-      cta: "View Achievement",
+      cta: "성과 보기",
     },
     {
       value: 13,
       decimals: 0,
       suffix: "",
-      label: "Tech & Tools",
+      label: "기술과 도구",
       href: "/skills",
-      cta: "See Skills",
+      cta: "기술 보기",
     },
   ];
 
@@ -89,17 +89,17 @@ export default function Testimonial1() {
               />
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500 shadow-[0_0_10px_rgba(34,197,94,0.8)]" />
             </span>
-            Professional Statistics
+            엔지니어링 지표
           </div>
         </div>
 
         {/* Main Heading with Refined Block Reveal Animation */}
         <div className="text-center max-w-5xl mx-auto relative text-neutral-900 dark:text-white px-4 space-y-1 md:space-y-2">
           {[
-            { text: "Sensors that observe.", color: "#6366f1", delay: 0 },
-            { text: "AI that runs at the edge.", color: "#10b981", delay: 0.15 },
-            { text: "Control that stays deterministic.", color: "#f59e0b", delay: 0.3 },
-            { text: "One resilient system.", color: "#ef4444", delay: 0.45 }
+            { text: "세상을 관찰하는 센서.", color: "#6366f1", delay: 0 },
+            { text: "엣지에서 동작하는 지능.", color: "#10b981", delay: 0.15 },
+            { text: "흔들리지 않는 결정론적 제어.", color: "#f59e0b", delay: 0.3 },
+            { text: "하나의 견고한 시스템.", color: "#ef4444", delay: 0.45 }
           ].map((line, i) => (
             <div key={i} className="relative block overflow-hidden py-1.5">
               <motion.h1

@@ -395,16 +395,16 @@
         "versionEdition": "2026 © 에디션"
     },
     "ctaSection": {
-        "title": "Let's Build Something",
-        "together": "Together",
+        "title": "아이디어를",
+        "together": "함께 만듭니다",
         "subtitle": "임베디드 시스템, 로보틱스, 엣지 AI와 회복탄력적 자율 시스템의 협업을 기다립니다. 구체적인 문제를 측정 가능한 동작 시스템으로 바꿔 봅시다.",
         "start": "연락하기",
         "work": "나의 여정 보기",
         "words": {
-            "amazing": "Amazing",
-            "innovative": "Innovative",
-            "intelligent": "Intelligent",
-            "creative": "Creative"
+            "amazing": "견고한 시스템으로",
+            "innovative": "혁신적인 결과로",
+            "intelligent": "지능형 제품으로",
+            "creative": "실제 동작으로"
         },
         "ribbon1": "C • C++ • Python • ROS 2 • OpenCV • YOLOv11 • TFLite • FastAPI • PostGIS • React • TypeScript • Linux",
         "ribbon2": "Embedded Systems • Edge AI • Robotics • Autonomous Navigation • Computer Vision • Real-Time Control • Simulation • System Integration"

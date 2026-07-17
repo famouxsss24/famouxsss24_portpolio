@@ -20,9 +20,9 @@ const certificates = [
 ];
 
 function ScrambleButton({ href }: { href: string }) {
-  const [displayText, setDisplayText] = useState("View All Achievements");
+  const [displayText, setDisplayText] = useState("모든 성과 보기");
   const [isScrambling, setIsScrambling] = useState(false);
-  const originalText = "View All Achievements";
+  const originalText = "모든 성과 보기";
   const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*";
 
   const scramble = () => {
@@ -82,10 +82,18 @@ const Column = ({ images, y }: ColumnProps) => {
         <div key={i} className="relative w-full overflow-hidden rounded-none bg-zinc-100 dark:bg-zinc-900 ring-1 ring-black/5 dark:ring-white/10" style={{ paddingTop: '75%' }}>
           <Image
             src={src}
-            alt={`Certificate ${i}`}
+            alt=""
+            aria-hidden="true"
             fill
             sizes="(max-width: 1024px) 50vw, 33vw"
-            className="pointer-events-none object-cover"
+            className="pointer-events-none object-cover scale-110 blur-2xl opacity-35"
+          />
+          <Image
+            src={src}
+            alt={`프로젝트 기록 ${i + 1}`}
+            fill
+            sizes="(max-width: 1024px) 50vw, 33vw"
+            className="pointer-events-none object-contain"
           />
         </div>
       ))}
@@ -143,13 +151,13 @@ export function CertificateShowcase() {
           <div className="space-y-6 w-full">
             <div className="space-y-4">
               <h2 className="text-sm font-bold tracking-[0.2em] text-primary/60 uppercase">
-                Projects & Achievements
+                프로젝트 & 성과
               </h2>
               <h3 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-[1.1] tracking-tight max-w-none text-foreground">
-                Turning <span className="text-shiny">systems thinking</span> into working results.
+                <span className="text-shiny">시스템 사고</span>를 실제로 동작하는 결과로.
               </h3>
               <p className="text-lg text-muted-foreground max-w-none leading-relaxed lg:whitespace-nowrap">
-                Real builds across robotics, embedded AI, spatial data, cyber defense, and production software.
+                로보틱스, 임베디드 AI, 공간 데이터, 사이버 방어와 운영 소프트웨어를 직접 구현한 기록입니다.
               </p>
             </div>
           </div>

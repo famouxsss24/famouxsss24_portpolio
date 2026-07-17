@@ -363,12 +363,12 @@ export const GitHubShowcase = () => {
           <motion.div layout className="space-y-6 max-w-2xl">
             <motion.div layout className="flex items-center gap-3 text-[#39d353]">
               <Github className="w-8 h-8" />
-              <span className="text-sm font-bold tracking-[0.3em] uppercase opacity-70">GitHub Ecosystem</span>
+              <span className="text-sm font-bold tracking-[0.3em] uppercase opacity-70">GitHub 활동</span>
             </motion.div>
             <motion.h2 layout className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[0.9em] text-black dark:text-white">
-              {loading ? "Initializing..." : <>Systems Engineering, <br />
+              {loading ? "불러오는 중..." : <>시스템 엔지니어링, <br />
                 <span className="flex items-center gap-2">
-                  now <span className="text-[#39d353]">Open Source.</span>
+                  이제 <span className="text-[#39d353]">오픈소스로.</span>
                   <Gift className="inline-flex text-[#39d353] rotate-12" size={40} />
                 </span></>}
             </motion.h2>
@@ -377,25 +377,25 @@ export const GitHubShowcase = () => {
                 <span className="text-3xl font-black text-[#39d353] tabular-nums tracking-tighter">
                   <Counter value={1469} trigger={!loading} />
                 </span>
-                <span className="text-[10px] font-black uppercase opacity-40 tracking-widest">Total Contributions</span>
+                <span className="text-[10px] font-black uppercase opacity-40 tracking-widest">누적 기여</span>
               </div>
               <div className="flex flex-col">
                 <span className="text-3xl font-black text-[#39d353] tabular-nums tracking-tighter">
                   <Counter value={data.stats.followers} trigger={!loading} />
                 </span>
-                <span className="text-[10px] font-black uppercase opacity-40 tracking-widest">Followers</span>
+                <span className="text-[10px] font-black uppercase opacity-40 tracking-widest">팔로워</span>
               </div>
               <div className="flex flex-col">
                 <span className="text-3xl font-black text-[#39d353] tabular-nums tracking-tighter">
                   <Counter value={data.stats.totalRepos} trigger={!loading} />
                 </span>
-                <span className="text-[10px] font-black uppercase opacity-40 tracking-widest">Repositories</span>
+                <span className="text-[10px] font-black uppercase opacity-40 tracking-widest">저장소</span>
               </div>
             </motion.div>
           </motion.div>
 
           <motion.p layout className='max-w-sm font-semibold text-lg text-black/50 dark:text-white/40 leading-relaxed pt-12 md:pt-20'>
-            {"A verified dashboard of technical milestones, total contributions, and real-time project activity."}
+            {"기술 이정표, 누적 기여와 실시간 프로젝트 활동을 검증 가능한 데이터로 보여줍니다."}
           </motion.p>
         </motion.div>
       </motion.div>
@@ -434,12 +434,12 @@ export const GitHubShowcase = () => {
                   <div className="space-y-6 max-w-2xl">
                     <div className="flex items-center gap-3 text-[#39d353]">
                       <Github className="w-8 h-8" />
-                      <span className="text-sm font-bold tracking-[0.3em] uppercase opacity-70">GitHub Ecosystem</span>
+                      <span className="text-sm font-bold tracking-[0.3em] uppercase opacity-70">GitHub 활동</span>
                     </div>
                     <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[0.9em] text-black dark:text-white">
-                      Systems Engineering, <br />
+                      시스템 엔지니어링, <br />
                       <span className="flex items-center gap-2">
-                        now <span className="text-[#39d353]">Open Source.</span>
+                        이제 <span className="text-[#39d353]">오픈소스로.</span>
                         <Gift className="inline-flex text-[#39d353] rotate-12" size={40} />
                       </span>
                     </h2>
@@ -452,13 +452,13 @@ export const GitHubShowcase = () => {
                   <div className="lg:col-span-2 relative bg-[#F8F8F8] dark:bg-[#111111] rounded-[2rem] p-8 border border-border/10">
                     <div className="relative z-10 flex flex-col h-full justify-between gap-8">
                       <div className="flex flex-col items-start gap-2">
-                        <p className="text-black/30 dark:text-white/20 text-[10px] font-black uppercase tracking-widest ml-4">Yearly Contributions</p>
+                        <p className="text-black/30 dark:text-white/20 text-[10px] font-black uppercase tracking-widest ml-4">연간 기여</p>
                         <motion.h3
                           whileHover={{ scale: 1.1, rotate: 0 }}
                           whileTap={{ scale: 0.9 }}
                           className="bg-[#39d353] text-black px-8 py-3 rounded-full text-xl font-black -rotate-1 shadow-lg hover:shadow-[#39d353]/50 hover:shadow-2xl transition-all w-fit cursor-pointer"
                         >
-                          Activity Heatmap
+                          활동 히트맵
                         </motion.h3>
                       </div>
                       <div className="w-full overflow-x-auto py-4 scrollbar-hide relative github-calendar-wrapper">
@@ -476,7 +476,7 @@ export const GitHubShowcase = () => {
                         whileTap={{ scale: 0.9 }}
                         className="bg-white text-black px-10 py-3 rounded-full text-xl font-black rotate-2 shadow-xl hover:shadow-white/50 hover:shadow-2xl transition-all cursor-pointer"
                       >
-                        Highlight Feature
+                        주요 성과
                       </motion.h3>
                     </div>
 
@@ -526,7 +526,7 @@ export const GitHubShowcase = () => {
                           whileTap={{ scale: 0.9 }}
                           className="bg-white text-black px-10 py-3 rounded-full text-xl font-black -rotate-1 shadow-xl hover:shadow-white/50 hover:shadow-2xl transition-all cursor-pointer"
                         >
-                          Pinned Repositories
+                          대표 저장소
                         </motion.h3>
                       </div>
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -551,20 +551,20 @@ export const GitHubShowcase = () => {
                   {/* 4. Commit History */}
                   <div className="relative bg-[#F8F8F8] dark:bg-[#111111] rounded-[2rem] p-6 lg:p-8 border border-border/10 flex flex-col h-full">
                     <div className="flex flex-col items-start gap-2 mb-6 shrink-0">
-                      <p className="text-black/30 dark:text-white/20 text-[10px] font-black uppercase tracking-widest ml-2">Realtime Activity</p>
+                      <p className="text-black/30 dark:text-white/20 text-[10px] font-black uppercase tracking-widest ml-2">실시간 활동</p>
                       <motion.h3
                         whileHover={{ scale: 1.1, rotate: 0 }}
                         whileTap={{ scale: 0.9 }}
                         className="bg-[#39d353] text-black px-8 py-3 rounded-full text-xl font-black rotate-1 shadow-lg hover:shadow-[#39d353]/50 hover:shadow-2xl transition-all w-fit cursor-pointer"
                       >
-                        Commit History
+                        커밋 기록
                       </motion.h3>
                     </div>
 
                     <div className="relative flex-1 min-h-[200px]">
                       <div className="absolute inset-0 flex flex-col gap-3 overflow-y-auto pr-2 custom-scrollbar">
                         {data.activity.length === 0 ? (
-                          <div className="text-sm opacity-50 text-center py-4">No recent activity</div>
+                          <div className="text-sm opacity-50 text-center py-4">최근 활동 없음</div>
                         ) : data.activity.map((act, i) => (
                           <div key={i} className="flex justify-between w-full gap-4 p-4 rounded-xl bg-white dark:bg-white/5 border border-black/5 dark:border-white/5 hover:border-[#39d353]/50 transition-colors shrink-0">
 

@@ -77,7 +77,7 @@ export default function StatsSection({ scrollYProgress, showOnly }: { scrollYPro
                             viewport={{ once: true }}
                             className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-foreground leading-tight"
                         >
-                            Build Notes & Field Logs
+                            제작 노트 & 현장 기록
                         </motion.h2>
                         <motion.p
                             initial={{ opacity: 0 }}
@@ -86,7 +86,7 @@ export default function StatsSection({ scrollYProgress, showOnly }: { scrollYPro
                             transition={{ delay: 0.2 }}
                             className="text-muted-foreground/80 text-lg md:text-xl font-medium max-w-2xl mx-auto"
                         >
-                            Project evidence, engineering decisions, and lessons from embedded AI, robotics, simulation, and spatial systems.
+                            임베디드 AI, 로보틱스, 시뮬레이션과 공간 시스템에서 남긴 프로젝트 증거, 엔지니어링 판단과 배움을 모았습니다.
                         </motion.p>
                     </div>
 
@@ -97,7 +97,7 @@ export default function StatsSection({ scrollYProgress, showOnly }: { scrollYPro
                                 href="/gallery" 
                                 className="group flex items-center gap-3 px-6 py-3.5 bg-foreground text-background rounded-full font-bold uppercase tracking-widest text-xs hover:scale-105 active:scale-95 transition-all shadow-xl border border-border/10"
                             >
-                                View Gallery
+                                갤러리 보기
                                 <ArrowUpRight className="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                             </Link>
                         </ZoomParallax>
@@ -111,12 +111,12 @@ export default function StatsSection({ scrollYProgress, showOnly }: { scrollYPro
                     <div className="flex items-center justify-between border-b border-border/50 pb-8">
                         <div className="space-y-1">
                             <h3 className="text-2xl font-bold text-foreground flex items-center gap-3">
-                                Latest Stories
+                                최신 기록
                             </h3>
-                            <p className="text-muted-foreground/60 font-medium uppercase tracking-widest text-xs">Articles • Insights • Technical Deep Dives</p>
+                            <p className="text-muted-foreground/60 font-medium tracking-widest text-xs">아티클 · 인사이트 · 기술 분석</p>
                         </div>
                         <Link href="/blog" className="hidden md:flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-muted-foreground/40 hover:text-foreground transition-colors group">
-                            Browse Full Archive
+                            전체 기록 보기
                             <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
                         </Link>
                     </div>
@@ -219,7 +219,7 @@ export default function StatsSection({ scrollYProgress, showOnly }: { scrollYPro
 
                     <div className="flex justify-center md:hidden pt-8">
                         <Link href="/blog" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-muted-foreground/40 hover:text-foreground transition-colors group">
-                            Browse Full Archive
+                            전체 기록 보기
                             <ArrowUpRight className="w-4 h-4" />
                         </Link>
                     </div>
