@@ -15,34 +15,32 @@
   "projects": [
     {
       "id": "1",
-      "title": "DAH — Team Flawless",
-      "category": "사이버 방어 시뮬레이션",
-      "year": "2026",
-      "description": "관측 무결성을 중심으로 한 Red/Blue AI 대결 시뮬레이션입니다. Red AI가 관측값을 오염시키면 Blue AI가 이상을 추정하고 노드를 격리한 뒤 Zero Trust 흐름으로 신뢰 상태를 복구합니다. 고정 seed로 2,000라운드 리플레이를 재현합니다.",
-      "image": "/project/famouxsss/dah.webp",
-      "demo": "https://dah-flawless-web.vercel.app",
-      "repo": "https://github.com/famouxsss24/DAH_TeamFlawless_",
-      "stack": ["Python", "Simulation", "Zero Trust"]
+      "title": "Arduino Air-Defense Turret",
+      "category": "임베디드 제어",
+      "year": "2025",
+      "description": "OpenCV로 5가지 색상의 풍선을 식별하고, 시리얼 통신으로 팬틸트 서보와 6연발 플라이휠 발사부를 제어한 터렛입니다. SolidWorks 설계와 3D 프린팅까지 직접 연결했습니다.",
+      "image": "/project/famouxsss/turret.webp",
+      "stack": ["Arduino", "C++", "OpenCV", "SolidWorks"]
     },
     {
       "id": "2",
-      "title": "ROLAB Autonomous UGV",
-      "category": "로보틱스",
+      "title": "Hanbami Village Website",
+      "category": "운영형 웹 서비스",
       "year": "2026",
-      "description": "GPS와 통신이 끊긴 환경을 위한 TurtleBot3 기반 자율주행 UGV입니다. 센싱, SLAM, Nav2, 하위 제어와 Isaac Sim 검증을 하나의 주행 파이프라인으로 통합합니다.",
-      "image": "/project/famouxsss/rolab.webp",
-      "repo": "https://github.com/famouxsss24/Rolab_turtlebot3",
-      "stack": ["ROS 2", "C++", "Python", "Linux", "Isaac Sim"]
+      "description": "경기 파주시 주월리 한배미마을의 실제 홈페이지입니다. 정보 구조와 반응형 화면을 설계하고, 배포 이후에도 주민과 방문자의 사용 흐름을 반영하며 운영하고 있습니다.",
+      "image": "/project/famouxsss/hanbami.webp",
+      "repo": "https://github.com/famouxsss24/hanbami-farm.kr",
+      "stack": ["HTML", "CSS", "JavaScript", "Netlify"]
     },
     {
       "id": "3",
-      "title": "Gneulro",
-      "category": "공간정보 내비게이션",
+      "title": "Raspberry Pi 5 Autonomous RC Car",
+      "category": "임베디드 AI",
       "year": "2026",
-      "description": "건물 그림자를 계산해 그늘이 많은 길을 추천하는 보행 내비게이션입니다. 건물과 태양 위치를 50m 격자 점수로 변환하고 PostGIS·GeoParquet에 저장한 뒤 FastAPI와 Leaflet으로 제공합니다.",
-      "image": "/project/famouxsss/gneulro.webp",
-      "repo": "https://github.com/famouxsss24/PDPH_PublicDataPythonHackathon",
-      "stack": ["Python", "FastAPI", "PostGIS", "GeoParquet", "Leaflet"]
+      "description": "Raspberry Pi 5에서 최적화된 YOLOv11n을 구동하는 자율주행 RC카입니다. TFLite INT8 변환으로 모델 크기를 75% 줄이면서 mAP 0.95와 30 FPS를 달성했습니다.",
+      "image": "/project/famouxsss/rc-car.webp",
+      "repo": "https://github.com/famouxsss24/4WD_4wheelguys",
+      "stack": ["YOLOv11", "TFLite", "OpenCV", "Raspberry Pi"]
     },
     {
       "id": "4",
@@ -57,49 +55,78 @@
     },
     {
       "id": "5",
-      "title": "Raspberry Pi 5 Autonomous RC Car",
-      "category": "임베디드 AI",
+      "title": "DAH — Team Flawless",
+      "category": "사이버 방어 시뮬레이션",
       "year": "2026",
-      "description": "Raspberry Pi 5에서 최적화된 YOLOv11n을 구동하는 자율주행 RC카입니다. ONNX에서 TFLite INT8로 변환해 모델 크기를 75% 줄이면서 mAP 0.95와 30 FPS를 달성했습니다.",
-      "image": "/project/famouxsss/rc-car.webp",
-      "repo": "https://github.com/famouxsss24/4WD_4wheelguys",
-      "stack": ["YOLOv11", "TFLite", "OpenCV", "Raspberry Pi"]
+      "description": "관측 무결성을 중심으로 한 Red/Blue AI 대결 시뮬레이션입니다. Blue AI가 오염된 관측을 추정·격리·복구하고, 고정 seed로 2,000라운드 결과를 재현합니다.",
+      "image": "/project/famouxsss/dah.webp",
+      "demo": "https://dah-flawless-web.vercel.app",
+      "repo": "https://github.com/famouxsss24/DAH_TeamFlawless_",
+      "stack": ["Python", "Simulation", "Zero Trust"]
     },
     {
       "id": "6",
-      "title": "Hanbami Village Website",
-      "category": "운영 웹사이트",
-      "year": "2025",
-      "description": "기획, 퍼블리싱, 배포와 운영을 맡은 실제 마을 웹사이트입니다. 일회성 과제가 아니라 주민과 방문자가 지역 정보를 쉽게 찾도록 정보 구조와 반응형 화면을 설계하고 계속 관리합니다.",
-      "image": "/project/famouxsss/hanbami.webp",
-      "repo": "https://github.com/famouxsss24/hanbami-farm.kr",
-      "stack": ["HTML", "CSS", "JavaScript", "Netlify"]
+      "title": "Gneulro",
+      "category": "공간 데이터",
+      "year": "2026",
+      "description": "건물 그림자를 계산해 그늘이 많은 길을 추천하는 보행 내비게이션입니다. 그림자를 50m 격자 점수로 변환해 PostGIS·GeoParquet에 저장하고 FastAPI와 Leaflet으로 제공합니다.",
+      "image": "/project/famouxsss/gneulro.webp",
+      "repo": "https://github.com/famouxsss24/PDPH_PublicDataPythonHackathon",
+      "stack": ["Python", "FastAPI", "PostGIS", "GeoParquet", "Leaflet"]
+    },
+    {
+      "id": "7",
+      "title": "ROLAB Autonomous UGV",
+      "category": "자율로봇 통합",
+      "year": "2026",
+      "description": "GPS와 통신이 끊긴 환경을 위한 TurtleBot3 기반 자율주행 UGV입니다. 센싱, SLAM, Nav2, 하위 제어와 Isaac Sim 검증을 하나의 주행 파이프라인으로 통합합니다.",
+      "image": "/project/famouxsss/rolab.webp",
+      "repo": "https://github.com/famouxsss24/Rolab_turtlebot3",
+      "stack": ["ROS 2", "C++", "Python", "Linux", "Isaac Sim"]
     }
   ],
   "roadmap": [
     {
       "id": "01",
-      "year": "2023",
-      "description": "광운대학교 정보융합학부에 입학해 소프트웨어, 데이터와 인간 중심 시스템의 기반을 쌓기 시작했습니다.",
-      "stack": ["Information Convergence", "Python", "Web"]
+      "year": "2025.09",
+      "description": "아두이노 터렛으로 비전 인식, 시리얼 통신, 기구와 구동부를 연결하며 센서에서 제어까지 이어지는 첫 통합 시스템을 완성했습니다.",
+      "stack": ["Arduino Turret", "OpenCV", "C++", "SolidWorks"]
     },
     {
       "id": "02",
-      "year": "2025",
-      "description": "컴퓨터 비전, Arduino 제어, 기구 설계와 실제 운영 웹사이트를 통해 소프트웨어에서 물리 시스템으로 영역을 확장했습니다.",
-      "stack": ["Arduino", "OpenCV", "C++", "SolidWorks"]
+      "year": "2026.03",
+      "description": "주월리 한배미마을 홈페이지를 기획·배포하고 실제 사용자의 피드백을 반영하며 운영형 제품의 책임 범위를 배웠습니다.",
+      "stack": ["Hanbami", "Web", "Deployment", "Operation"]
     },
     {
       "id": "03",
-      "year": "2026",
-      "description": "지능형로봇 복수전공과 ROLAB 활동을 시작하고 ROS 2 자율주행, 엣지 AI 최적화, 공간 데이터와 국방 시뮬레이션 프로젝트를 통합했습니다.",
-      "stack": ["ROS 2", "Embedded AI", "Robotics", "Linux"]
+      "year": "2026.03–05",
+      "description": "Raspberry Pi 5 RC카에서 YOLOv11n을 INT8로 최적화해 제한된 장치의 실시간 인지와 주행 제어를 연결했습니다.",
+      "stack": ["Raspberry Pi", "YOLOv11", "TFLite", "Edge AI"]
     },
     {
       "id": "04",
-      "year": "NEXT",
-      "description": "결정론적 STM32 센서 노드를 만들고 GPS 두절 환경을 위한 회복탄력적 자율 시스템에 연결합니다.",
-      "stack": ["STM32", "FreeRTOS", "Real-Time Control"]
+      "year": "2026.06–07",
+      "description": "D4D에서 방산 공급망의 6개 위험 축과 37개 지표를 의사결정 대시보드로 시각화했습니다.",
+      "stack": ["D4D", "React", "TypeScript", "Visualization"]
+    },
+    {
+      "id": "05",
+      "year": "2026.07",
+      "description": "DAH에서 Red/Blue AI 전투, 관측 무결성 방어와 재현 가능한 시뮬레이션을 구현했습니다.",
+      "stack": ["DAH", "Python", "Simulation", "Zero Trust"]
+    },
+    {
+      "id": "06",
+      "year": "2026.08",
+      "description": "PDPH Gneulro에서 그림자 계산부터 공간 데이터 저장, API와 지도 UI까지 서비스의 데이터 흐름을 구축하고 있습니다.",
+      "stack": ["PDPH", "PostGIS", "FastAPI", "Leaflet"]
+    },
+    {
+      "id": "07",
+      "year": "2026.08–",
+      "description": "ROLAB ROS 2 프로젝트에서 SLAM, Nav2, 센서와 하위 제어를 통합해 GPS 두절 환경의 자율주행 UGV로 확장하고 있습니다.",
+      "stack": ["ROLAB", "ROS 2", "SLAM", "Nav2"]
     }
   ]
 }

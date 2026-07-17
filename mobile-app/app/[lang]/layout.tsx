@@ -15,8 +15,8 @@ const syne = Syne({ subsets: ["latin"], variable: "--font-syne" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Famouxsss — Embedded AI & Robotics",
-  description: "Yoo Myeonghyun's embedded AI and robotics portfolio.",
+  title: "Famouxsss — Embedded AI & Robotics Engineering",
+  description: "유명현의 임베디드 AI·로보틱스 엔지니어링 포트폴리오.",
 };
 
 export function generateStaticParams() {

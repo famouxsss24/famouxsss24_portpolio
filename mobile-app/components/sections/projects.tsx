@@ -199,11 +199,20 @@ const ProjectCard = React.memo(function ProjectCard({ project, onClick }: { proj
                     <div className="absolute inset-0 z-0">
                         <Image
                             src={project.image}
+                            alt=""
+                            aria-hidden="true"
+                            fill
+                            sizes="(max-width: 1280px) 100vw, 45vw"
+                            loading="lazy"
+                            className="object-cover opacity-25 blur-2xl scale-110 transition-all duration-1000 group-hover:opacity-45"
+                        />
+                        <Image
+                            src={project.image}
                             alt={project.title}
                             fill
                             sizes="(max-width: 1280px) 100vw, 45vw"
                             loading="lazy"
-                            className="object-cover opacity-60 group-hover:opacity-100 group-hover:scale-105 transition-all duration-1000 grayscale group-hover:grayscale-0"
+                            className="object-contain p-3 md:p-5 opacity-70 group-hover:opacity-100 transition-all duration-1000 grayscale group-hover:grayscale-0"
                         />
                         <div className="absolute inset-0 bg-linear-to-t from-background via-background/40 to-transparent" />
                     </div>

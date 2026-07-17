@@ -42,13 +42,23 @@ export function ProjectModal({ open, onOpenChange, project }: ProjectModalProps)
 
                     <div className="relative w-full h-[40vh] sm:h-[50vh] shrink-0">
                         {project.image && (
-                            <Image
-                                src={project.image}
-                                alt={project.title}
-                                fill
-                                className="object-cover rounded-lg"
-                                priority
-                            />
+                            <>
+                                <Image
+                                    src={project.image}
+                                    alt=""
+                                    aria-hidden="true"
+                                    fill
+                                    className="object-cover rounded-lg blur-2xl scale-110 opacity-35"
+                                    priority
+                                />
+                                <Image
+                                    src={project.image}
+                                    alt={project.title}
+                                    fill
+                                    className="object-contain rounded-lg p-3 sm:p-5"
+                                    priority
+                                />
+                            </>
                         )}
                         <div className="absolute inset-0 bg-linear-to-t from-background to-transparent" />
 

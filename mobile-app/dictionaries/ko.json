@@ -25,7 +25,7 @@
   "projectsIntro": "센서, 지능, 제어와 운용 화면을 하나의 시스템으로 연결한 작업들입니다.",
   "projectsScrollText": "스크롤하여 탐색",
   "projectsEndText": "끝",
-  "roadmapDescription": "소프트웨어에서 임베디드 AI와 자율 로봇 시스템으로 확장해 온 과정입니다.",
+  "roadmapDescription": "아두이노 터렛에서 운영형 웹, 엣지 AI, 방산 시각화, 공간 데이터와 ROS 2 자율로봇으로 확장해 온 실제 순서입니다.",
   "contactIntroText": "새 시스템을 처음부터 만들거나, 이미 있는 시스템을 더 멀리 가져가고 싶다면 연락해 주세요.",
   "sendEmail": "이메일 보내기",
   "directLine": "전화",
@@ -34,7 +34,7 @@
   "projectDetails": "상세 정보",
   "aboutProject": "프로젝트 소개",
   "technologies": "기술",
-  "liveDemo": "라이브 데모",
+  "liveDemo": "실행 화면",
   "sourceCode": "소스 코드",
   "notFound": {
     "title": "페이지를 찾을 수 없습니다",

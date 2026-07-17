@@ -1,11 +1,21 @@
 import 'server-only';
 import type { Locale } from './i18n';
 import type enDict from '@/dictionaries/en.json';
-import type enContent from '@/contents/en.json';
 import type sharedContent from '@/contents/shared.json';
+import type { ProjectItem } from '@/types/project';
+import type { RoadmapItem } from '@/types/roadmap';
 
 export type DictionaryType = typeof enDict;
-export type ContentLanguageType = typeof enContent;
+export type ContentLanguageType = {
+    about: {
+        intro: string;
+        description: string;
+        full: string;
+    };
+    manifesto: string[];
+    projects: ProjectItem[];
+    roadmap: RoadmapItem[];
+};
 export type SharedDataType = typeof sharedContent;
 
 type Loader<T> = () => Promise<T>;
