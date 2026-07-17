@@ -1,0 +1,38 @@
+{
+  "contact": {
+    "location": "Seoul, Republic of Korea",
+    "email": "gemini3943@gmail.com",
+    "phone": ""
+  },
+  "social": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/famouxsss24"
+    }
+  ],
+  "stack": {
+    "frontend": [
+      { "name": "React", "icon": "/stack/react.svg", "featured": true },
+      { "name": "TypeScript", "icon": "/stack/typescript.svg", "featured": true },
+      { "name": "JavaScript", "icon": "/stack/javascript.svg" },
+      { "name": "HTML5", "icon": "/stack/html5.svg" },
+      { "name": "CSS3", "icon": "/stack/css3.svg" }
+    ],
+    "backend": [
+      { "name": "Python", "icon": "/stack/python.svg", "featured": true },
+      { "name": "C++", "icon": "/stack/cplusplus.svg", "featured": true },
+      { "name": "C", "icon": "/stack/c.svg" },
+      { "name": "ROS 2", "icon": "/stack/ros.svg", "featured": true },
+      { "name": "OpenCV", "icon": "/stack/opencv.svg" }
+    ],
+    "database": [
+      { "name": "PostgreSQL / PostGIS", "icon": "/stack/postgresql.svg", "featured": true }
+    ],
+    "tools": [
+      { "name": "Linux", "icon": "/stack/linux.svg", "featured": true },
+      { "name": "Raspberry Pi", "icon": "/stack/raspberrypi.svg" },
+      { "name": "Git", "icon": "/stack/git.svg" },
+      { "name": "Vercel", "icon": "/stack/vercel.svg" }
+    ]
+  }
+}

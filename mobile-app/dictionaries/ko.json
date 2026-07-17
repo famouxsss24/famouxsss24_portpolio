@@ -1,0 +1,44 @@
+{
+  "nav": {
+    "home": "홈",
+    "about": "소개",
+    "stack": "기술",
+    "projects": "프로젝트",
+    "roadmap": "여정",
+    "contact": "연락"
+  },
+  "title": {
+    "about": "소개",
+    "stack": "기술",
+    "projects": "프로젝트",
+    "roadmap": "여정",
+    "contact": "연락"
+  },
+  "scrollDown": "스크롤",
+  "contactMe": "연락하기",
+  "exploreProjects": "프로젝트 보기",
+  "readFullVersion": "전체 소개 읽기",
+  "frontendStack": "프론트엔드 기술",
+  "backendStack": "임베디드·백엔드",
+  "databaseStack": "데이터베이스",
+  "toolsStack": "도구·인프라",
+  "projectsIntro": "센서, 지능, 제어와 운용 화면을 하나의 시스템으로 연결한 작업들입니다.",
+  "projectsScrollText": "스크롤하여 탐색",
+  "projectsEndText": "끝",
+  "roadmapDescription": "소프트웨어에서 임베디드 AI와 자율 로봇 시스템으로 확장해 온 과정입니다.",
+  "contactIntroText": "새 시스템을 처음부터 만들거나, 이미 있는 시스템을 더 멀리 가져가고 싶다면 연락해 주세요.",
+  "sendEmail": "이메일 보내기",
+  "directLine": "전화",
+  "allRightsReserved": "모든 권리 보유.",
+  "contactModalDescription": "이메일이나 GitHub로 연락해 주세요.",
+  "projectDetails": "상세 정보",
+  "aboutProject": "프로젝트 소개",
+  "technologies": "기술",
+  "liveDemo": "라이브 데모",
+  "sourceCode": "소스 코드",
+  "notFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "description": "요청한 페이지가 없거나 주소가 변경되었습니다.",
+    "goHome": "홈으로"
+  }
+}

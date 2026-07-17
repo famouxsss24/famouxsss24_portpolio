@@ -1,0 +1,516 @@
+{
+    "navigation": {
+        "home": "Home",
+        "about": "About",
+        "projects": "Projects",
+        "experience": "Experience",
+        "skills": "Skills",
+        "achievements": "Achievements",
+        "blog": "Blog",
+        "gallery": "Gallery",
+        "contact": "Contact",
+        "resume": "Resume",
+        "tools": "Tools",
+        "menu": {
+            "achievements": "Achievements",
+            "achievementsDesc": "Certifications, awards, and milestones",
+            "skills": "Skills",
+            "skillsDesc": "Technologies and tools I work with",
+            "experience": "Experience",
+            "experienceDesc": "My professional journey and growth",
+            "projects": "Projects",
+            "projectsDesc": "A showcase of all my work",
+            "blog": "Blog",
+            "blogDesc": "Thoughts and technical explorations",
+            "gallery": "Gallery",
+            "galleryDesc": "Visual archive of media and projects"
+        },
+        "shortcuts": {
+            "volume1": "Volume I: Identity",
+            "volume2": "Volume II: Professional Sequence",
+            "volume3": "Volume III: Competency Matrix",
+            "volume4": "Volume IV: Creative Output",
+            "preview": "Preview Mode",
+            "idRef": "ID_REF"
+        }
+    },
+    "hero": {
+        "greeting": "Welcome to my digital space",
+        "subtitle": "Embedded Systems • Edge AI • Robotics",
+        "cta": {
+            "primary": "Explore Projects",
+            "secondary": "Get in Touch",
+            "exploreMore": "Explore More"
+        },
+        "badge": "Available for opportunities",
+        "scroll": "Scroll Down",
+        "role": "Embedded AI & Robotics Engineer",
+        "description": "Building resilient systems at the intersection of <span class='text-primary font-semibold'>sensing</span>, <span class='text-secondary font-semibold'>edge intelligence</span>, and <span class='text-accent font-semibold'>deterministic control</span>."
+    },
+    "about": {
+        "title": "About Me",
+        "subtitle": "Embedded AI & Robotics Builder",
+        "description": "I connect sensors, embedded control, autonomous navigation, simulation, and operational interfaces into one resilient system.",
+        "stats": {
+            "experience": "Years Learning",
+            "projects": "Projects Done",
+            "certifications": "Certifications",
+            "competitions": "Competitions"
+        },
+        "identity": "Identity Link Established",
+        "architecting": "Engineering",
+        "digitalReality": "resilient autonomy",
+        "leadIn": {
+            "label": "WHAT I DO",
+            "tagline": "CORE FOCUS",
+            "headlineAI": "Edge intelligence.",
+            "headlineData": "Reliable sensing.",
+            "headlineSoftware": "Deterministic control",
+            "thesis": "I build autonomous systems and the <span class='text-primary italic font-serif-elegant font-normal'>embedded foundations</span> that keep them operating when GPS or communications disappear.",
+            "scope": "Focusing on sensor-to-control pipelines, efficient edge inference, robotics integration, and interfaces that make system behavior observable.",
+            "bridging": "Bridging simulation and hardware.",
+            "integration": "From data acquisition and embedded firmware to ROS 2 navigation and operational dashboards, I connect the entire system.",
+            "signature": "Famouxsss",
+            "role": "Embedded AI & Robotics Engineer",
+            "aboutMe": "About Me",
+            "scroll": "Scroll to Explore",
+            "shortStory": "My Short Story"
+        },
+        "coreEngineering": {
+            "label": "Core Engineering",
+            "title": "Proven <span class='text-primary italic font-serif font-light lowercase'>stack.</span> <br /> Measurable <span class='italic font-serif font-light text-foreground'>results.</span>",
+            "p1": "I build perception and control pipelines with C/C++, Python, ROS 2, OpenCV, YOLO, and TensorFlow Lite.",
+            "p2": "I connect embedded hardware to FastAPI, PostGIS, React, and map or dashboard interfaces when a system needs an operational surface.",
+            "p3": "Projects are validated through reproducible simulation, edge-device measurements, version control, and real deployments.",
+            "gpa": "Academic GPA",
+            "projects": "Projects Built",
+            "years": "Years Exp."
+        },
+        "emergingResearch": {
+            "label": "Exploration Phase",
+            "title": "EMERGING RESEARCH <span class='italic font-serif font-light text-primary lowercase'>&</span> EXPANSION",
+            "agentic": {
+                "title": "RESILIENT AUTONOMY",
+                "desc": "Developing systems that continue sensing, navigating, and controlling when GPS, networks, or higher-level autonomy become unreliable."
+            },
+            "web3": {
+                "title": "REAL-TIME EMBEDDED CONTROL",
+                "desc": "Extending the stack with STM32 and FreeRTOS so lower-level sensing and control remain deterministic under operational pressure."
+            }
+        },
+        "profile": {
+            "title": "Connecting Sensors, Intelligence, and Control <br /> Into One Resilient System.",
+            "narrativeLabel": "Core Narrative",
+            "narrative": "At Kwangwoon University, I study Information Convergence and double-major in Intelligent Robotics, with a focus on complete autonomous and embedded systems.",
+            "narrative2": "My work combines sensors, efficient AI inference, robotics middleware, control, simulation, and interfaces to deliver systems that can be measured and trusted.",
+            "pillars": {
+                "reliable": {
+                    "title": "Robust by Design",
+                    "desc": "Engineered for reliability under scale and operational pressure."
+                },
+                "optimized": {
+                    "title": "Production-Ready",
+                    "desc": "From prototype to deployment with engineering discipline."
+                },
+                "maintainable": {
+                    "title": "Architected for Evolution",
+                    "desc": "Designed to grow, adapt, and sustain long-term system development."
+                },
+                "evolvable": {
+                    "title": "Data-Driven Intelligence",
+                    "desc": "Decisions powered by models, metrics, and measurable performance."
+                }
+            }
+        },
+        "closing": {
+            "experience": {
+                "label": "BACKGROUND",
+                "title1": "KEY",
+                "title2": "EXPERIENCE",
+                "viewMore": "Full Experience"
+            },
+            "projects": {
+                "label": "PORTFOLIO",
+                "title1": "FLAGSHIP",
+                "title2": "PROJECTS",
+                "viewMore": "All Projects"
+            },
+            "experiencesList": [
+                {
+                    "company": "ROLAB Robotics Club",
+                    "role": "ROBOTICS SYSTEM DEVELOPER",
+                    "desc": "Integrating ROS 2, SLAM, Nav2, sensors, and lower-level control for an autonomous UGV designed for GPS-denied operation."
+                },
+                {
+                    "company": "Public Data Python Hackathon",
+                    "role": "DATA & BACKEND DEVELOPER",
+                    "desc": "Built the spatial data pipeline, FastAPI service, and Leaflet map interface for Gneulro's building-shadow route system."
+                },
+                {
+                    "company": "Match-Up Embedded AI Optimization",
+                    "role": "EMBEDDED AI ENGINEER",
+                    "desc": "Quantized YOLOv11n to TFLite INT8 and integrated real-time inference into a Raspberry Pi 5 autonomous RC car."
+                },
+                {
+                    "company": "Team Flawless",
+                    "role": "AI COMBAT & SIMULATION DEVELOPER",
+                    "desc": "Implemented Red/Blue AI combat logic, observation-integrity defense, and reproducible 2,000-round battle replays."
+                },
+                {
+                    "company": "D4D Early Warning System",
+                    "role": "FRONTEND & VISUALIZATION DEVELOPER",
+                    "desc": "Visualized six defense-supply-chain risk axes and 37 indicators across radar, graph, and map views."
+                }
+            ],
+            "projectsList": [
+                {
+                    "title": "DAH — Team Flawless",
+                    "desc": "A Red/Blue cyber-defense simulation where attacking AI contaminates observations and defending AI estimates, isolates, and restores trust."
+                },
+                {
+                    "title": "ROLAB Autonomous UGV",
+                    "desc": "A TurtleBot3-based autonomous vehicle connecting sensors, SLAM, Nav2, and control for GPS-denied missions."
+                },
+                {
+                    "title": "Gneulro",
+                    "desc": "A walking-navigation service that computes building shadows and scores shaded routes on a 50-meter spatial grid."
+                },
+                {
+                    "title": "D4D — Defense EWS",
+                    "desc": "An early-warning dashboard for detecting defense supply-chain risk through six axes and 37 indicators."
+                },
+                {
+                    "title": "Raspberry Pi 5 Autonomous RC Car",
+                    "desc": "A real-time edge-AI driving system achieving 30 FPS after INT8 quantization and a 75% model-size reduction."
+                }
+            ],
+            "discoverMore": "Discover More"
+        }
+    },
+    "projects": {
+        "title": "Projects",
+        "subtitle": "A showcase of my creative and technical work",
+        "search": "Search projects...",
+        "viewAll": "View All Projects",
+        "viewProject": "View Project",
+        "liveDemo": "Live Demo",
+        "sourceCode": "Source Code",
+        "techStack": "Tech Stack",
+        "tools": "Tools Used",
+        "highlights": "Highlights",
+        "challenges": "Challenges",
+        "filters": {
+            "all": "All",
+            "ongoing": "Ongoing",
+            "completed": "Completed"
+        },
+        "sections": {
+            "missionBrief": "Mission Brief",
+            "keyFeatures": "Key Features",
+            "engineeringChronicles": "Engineering Chronicles",
+            "visualGallery": "Visual Gallery",
+            "installation": "Installation Instructions",
+            "projectAccess": "Project Access",
+            "technologies": "Technologies",
+            "contents": "Table of Contents",
+            "moreProjects": "More Projects",
+            "backToProjects": "Back to Projects",
+            "viewMore": "View More",
+            "viewLess": "Show Less",
+            "solution": "Solution",
+            "liveDemo": "Live Demo",
+            "sourceCode": "Source Code"
+        },
+        "status": {
+            "ongoing": "Active Development",
+            "completed": "Completed Project"
+        },
+        "metadata": {
+            "role": "Role",
+            "timeline": "Timeline",
+            "team": "Team",
+            "techStack": "Tech Stack",
+            "roleValue": "Systems Engineer",
+            "teamValue": "Individual",
+            "techStackValue": "{count} Technologies"
+        }
+    },
+    "experience": {
+        "title": "Experience",
+        "subtitle": "My professional journey and growth",
+        "showDetail": "Show Detail",
+        "hideDetail": "Hide Detail",
+        "tasks": "TASKS",
+        "learned": "WHAT I LEARNED",
+        "impact": "IMPACT",
+        "present": "Present",
+        "responsibilities": "Responsibilities",
+        "skills": "Skills Used",
+        "month": "month",
+        "months": "months",
+        "year": "year",
+        "years": "years",
+        "type": {
+            "full-time": "Full-time",
+            "part-time": "Part-time",
+            "internship": "Internship",
+            "freelance": "Freelance",
+            "contract": "Contract",
+            "apprenticeship": "Apprenticeship",
+            "volunteer": "Volunteer"
+        },
+        "filters": {
+            "all": "All",
+            "latest": "Latest",
+            "oldest": "Oldest",
+            "ongoing": "Ongoing"
+        },
+        "education": {
+            "title": "Education"
+        }
+    },
+    "expertise": {
+        "title": "Core Capabilities",
+        "subtitle": "Specialized in cutting-edge technologies that power modern digital experiences",
+        "dragHint": "Drag or scroll to explore"
+    },
+    "skills": {
+        "title": "Skills & Tools",
+        "subtitle": "Technologies and tools I work with",
+        "hard": "Hard Skills",
+        "soft": "Soft Skills",
+        "technical": "Technical Proficiency",
+        "tools": "Tools & Software",
+        "pillars": "Core Pillars",
+        "achievements": "Verified Achievements",
+        "level": {
+            "beginner": "Beginner",
+            "intermediate": "Intermediate",
+            "advanced": "Advanced",
+            "expert": "Expert"
+        }
+    },
+    "achievements": {
+        "title": "Achievements",
+        "subtitle": "Certifications, awards, and milestones",
+        "search": "Search achievements...",
+        "viewCredential": "View Credential",
+        "category": {
+            "all": "All",
+            "certification": "Certification",
+            "award": "Award",
+            "publication": "Publication",
+            "competition": "Competition"
+        },
+        "sort": {
+            "newest": "Newest",
+            "oldest": "Oldest"
+        },
+        "stats": {
+            "total": "Total Achievements",
+            "awards": "Awards Won",
+            "certifications": "Certifications"
+        }
+    },
+    "contact": {
+        "title": "Get in Touch",
+        "subtitle": "Let's build something amazing together",
+        "form": {
+            "name": "Your Name",
+            "email": "Your Email",
+            "subject": "Subject",
+            "message": "Your Message",
+            "messagePlaceholder": "Tell me about your project...",
+            "send": "Send Message",
+            "submit": "SEND MESSAGE",
+            "sending": "SENDING...",
+            "sent": "SENT!",
+            "success": "Message sent successfully!",
+            "error": "Something went wrong. Please try again."
+        },
+        "social": {
+            "title": "Connect on Social Media"
+        },
+        "faq": {
+            "title": "Frequently Asked Questions"
+        },
+        "info": {
+            "email": "Email",
+            "phone": "Phone",
+            "location": "Location",
+            "availability": "Open for opportunities"
+        },
+        "hero": {
+            "title": "LET'S TALK",
+            "subtitle": "Have an idea? Let's build something extraordinary together.",
+            "ticker": {
+                "build": "Let's Build Something Amazing · ",
+                "freelance": "Available for Freelance · "
+            }
+        },
+        "faqData": [
+            {
+                "q": "What is your main area of expertise?",
+                "a": "I focus on embedded AI and robotics: sensor-to-control pipelines, ROS 2 navigation, computer vision, edge inference, and real-time lower-level control."
+            },
+            {
+                "q": "Are you available for research or freelance collaborations?",
+                "a": "I am open to internships, research, and technical collaborations related to embedded systems, robotics, edge AI, simulation, and system visualization."
+            },
+            {
+                "q": "What is your typical tech stack for production?",
+                "a": "Depending on the system, I use C/C++, Python, ROS 2, OpenCV, YOLO, TensorFlow Lite, FastAPI, PostGIS, React, and TypeScript."
+            },
+            {
+                "q": "Do you have experience with enterprise or lab projects?",
+                "a": "Yes. My documented work includes an autonomous UGV, an embedded-AI RC car, cyber-defense simulation, a spatial routing service, and a defense supply-chain early-warning dashboard."
+            },
+            {
+                "q": "How can we start a partnership or project?",
+                "a": "Use the contact form above or email gemini3943@gmail.com with the problem, expected scope, and timeline."
+            }
+        ]
+    },
+    "footer": {
+        "copyright": "All rights reserved.",
+        "madeWith": "Made with",
+        "more": "More",
+        "marquee": [
+            "Open to Opportunities",
+            "Frontend Development",
+            "Backend Architecture",
+            "UI/UX Design",
+            "Creative Coding",
+            "System Optimization"
+        ],
+        "cta": {
+            "title": "Let's Work",
+            "titleHighlight": "Together",
+            "subtitle": "Have a project in mind? Let's build something extraordinary that solves real problems."
+        },
+        "links": "LINKS",
+        "socials": "SOCIALS",
+        "localTime": "LOCAL TIME",
+        "version": "VERSION",
+        "versionEdition": "2026 © Edition"
+    },
+    "ctaSection": {
+        "title": "Let's Build Something",
+        "together": "Together",
+        "subtitle": "Open to collaborations in embedded systems, robotics, edge AI, and resilient autonomy. Let’s turn a concrete problem into a measurable working system.",
+        "start": "Hire Me",
+        "work": "View My Journey",
+        "words": {
+            "amazing": "Amazing",
+            "innovative": "Innovative",
+            "intelligent": "Intelligent",
+            "creative": "Creative"
+        },
+        "ribbon1": "C • C++ • Python • ROS 2 • OpenCV • YOLOv11 • TFLite • FastAPI • PostGIS • React • TypeScript • Linux",
+        "ribbon2": "Embedded Systems • Edge AI • Robotics • Autonomous Navigation • Computer Vision • Real-Time Control • Simulation • System Integration"
+    },
+    "stats": {
+        "systemStatus": "System Status: Analytics Active",
+        "portfolio": "Engineering Metrics",
+        "totalPulse": "Total Pulse",
+        "peakActivity": "Peak Activity",
+        "dailyAverage": "Daily Average",
+        "currentSprint": "Current Sprint",
+        "engageFlow": "Engage Flow",
+        "weeklyEffort": "Weekly Coding Effort",
+        "processSpeed": "Process Speed",
+        "avgPerf": "Average Performance",
+        "latency": "LATENCY: 14MS",
+        "system": "SYSTEM: DARWIN_X64_STABLE",
+        "scanning": "SCANNING_LIVE_RESOURCES",
+        "engineering": "ENGINEERING",
+        "metrics": "METRICS",
+        "analyticsSub": "ANALYTICS / INFRASTRUCTURE / PERFORMANCE DATA",
+        "statusOnline": "STATUS: ONLINE",
+        "loadStable": "SYSTEM_LOAD: STABLE"
+    },
+    "projectHeader": {
+        "title": "Engineering Resilient Autonomy",
+        "subtitle": "A documented collection of embedded, robotics, and data systems—from <span class='font-bold text-foreground'>edge intelligence</span> and real-time control to simulation and operational interfaces."
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "Something went wrong",
+        "notFound": "Page not found",
+        "backHome": "Back to Home",
+        "viewMore": "View More",
+        "readMore": "Read More",
+        "close": "Close",
+        "download": "Download",
+        "share": "Share",
+        "scrollAudit": "Scroll to explore"
+    },
+    "technical": {
+        "github": {
+            "title": "GitHub Contributions",
+            "description": "My GitHub activity over the last year.",
+            "total": "Total",
+            "thisWeek": "This Week",
+            "best": "Best",
+            "average": "Average",
+            "less": "Less",
+            "more": "More"
+        },
+        "wakatime": {
+            "title": "WakaTime Stats",
+            "description": "Coding activity over the last 7 days.",
+            "lastUpdate": "Last Updated",
+            "startDate": "Start Date",
+            "endDate": "End Date",
+            "dailyAverage": "Daily Average",
+            "totalWeek": "Total This Week",
+            "bestDay": "Best Day",
+            "totalSince": "Total Since Joined",
+            "topLanguages": "Top Languages"
+        }
+    },
+    "blog": {
+        "title": "Thoughts & Explorations",
+        "subtitle": "Notes on embedded AI, autonomous robotics, simulation, spatial data, and the engineering decisions behind working systems.",
+        "sectionBadge": "The Digital Archive",
+        "search": "Search articles...",
+        "readTime": "min read",
+        "readMore": "Read Post",
+        "back": "Back to Blog",
+        "noResults": "No articles found",
+        "categories": {
+            "applied-ai": "Applied AI",
+            "software-development": "Software Dev",
+            "about-me": "About Me",
+            "more": "More"
+        }
+    },
+    "gallery": {
+        "title": "Visual Archive",
+        "subtitle": "A curated collection of project highlights, technical documentation, and creative visual explorations.",
+        "filter": {
+            "all": "All Media",
+            "image": "Photos",
+            "video": "Videos"
+        },
+        "viewMedia": "View Media"
+    },
+    "chatbot": {
+        "title": "AI Assistant",
+        "subtitle": "Ask me about Famouxsss",
+        "placeholder": "Type a message...",
+        "greeting": "Hi! I'm an AI assistant for **{name}**. 👋\n\nI can answer questions about:\n- Skills & technical expertise\n- Projects and work\n- Experience\n- Education\n- And more!\n\nAnything you'd like to ask?",
+        "suggestions": [
+            "What are your main skills?",
+            "Tell me about your best project",
+            "What is your work experience?",
+            "What AI skills do you have?"
+        ],
+        "error": "An error occurred. Please try again.",
+        "invalidResponse": "Invalid response from server.",
+        "unknownError": "An unknown error occurred.",
+        "retry": "Try again",
+        "inputHint": "Enter to send, Shift+Enter for newline",
+        "close": "Close chat"
+    }
+}
